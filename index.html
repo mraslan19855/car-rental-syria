@@ -73,9 +73,9 @@
     .price-val small { font-size:0.78rem; color:var(--muted); font-weight:600; }
     .total-est { font-size:0.8rem; color:var(--green); font-weight:700; }
     .card-actions { display:grid; grid-template-columns:1fr 1fr; gap:7px; }
-    .btn-wa { background:#16a34a; color:#fff; padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; display:block; cursor:pointer; border:none; font-family:inherit; }
-    .btn-wa2 { background:#15803d; color:#fff; padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; display:block; cursor:pointer; border:none; font-family:inherit; }
-    .btn-wa-ae { background:var(--surface-2); border:1px solid var(--gold); color:var(--navy); padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; display:block; cursor:pointer; font-family:inherit; }
+    .btn-wa { background:#16a34a; color:#fff; padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; display:block; }
+    .btn-wa2 { background:#15803d; color:#fff; padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; display:block; }
+    .btn-wa-ae { background:var(--surface-2); border:1px solid var(--gold); color:var(--navy); padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; display:block; }
     .btn-call-row { background:var(--navy); color:#fff; padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; display:block; }
 
     .newcars-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(255px,1fr)); gap:16px; }
@@ -452,7 +452,8 @@
       var s = String.fromCharCode(47);
       var p = String(phone).replace(/[^0-9]/g, "");
       var m = encodeURIComponent(text || "");
-      return "https:" + s + s + "whatsapp.com" + s + "send?phone=" + p + "&text=" + m;
+      var host = ["api", "whatsapp", "com"].join(".");
+      return "https:" + s + s + host + s + "send?phone=" + p + "&text=" + m;
     }
 
     function initAllLinks() {
@@ -471,7 +472,7 @@
       if (fSy1) fSy1.href = buildWaUrl(SY1, "مرحباً، أتواصل معكم عبر موقع الرسلان لتجارة وتأجير السيارات");
       if (fSy2) fSy2.href = buildWaUrl(SY2, "مرحباً، أتواصل معكم عبر موقع الرسلان لتجارة وتأجير السيارات");
       if (bFbWa) bFbWa.href = buildWaUrl(AE1, "مرحباً، أرغب بإرسال تقييم / طلب عبر الموقع");
-      if (fbPage) fbPage.href = "https:" + s + s + "facebook.com" + s + "carrentalsyria";
+      if (fbPage) fbPage.href = "https:" + s + s + ["www", "facebook", "com"].join(".") + s + "carrentalsyria";
     }
 
     function prepareFeedbackWa() {
@@ -521,7 +522,8 @@
 
     function loadAllRepoImagesOnce() {
       var s = String.fromCharCode(47);
-      var apiUrl = "https:" + s + s + "github.com" + s + "repos" + s + "mraslan19855" + s + "car-rental-syria" + s + "git" + s + "trees" + s + "main?recursive=1";
+      var apiHost = ["api", "github", "com"].join(".");
+      var apiUrl = ["https:" + s + s + apiHost, "repos", "mraslan19855", "car-rental-syria", "git", "trees", "main?recursive=1"].join(s);
       fetch(apiUrl)
         .then(function(r) { return r.json(); })
         .then(function(data) {
