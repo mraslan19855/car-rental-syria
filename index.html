@@ -121,9 +121,9 @@
     .price-val small { font-size:0.78rem; color:var(--muted); font-weight:600; }
     .total-est { font-size:0.8rem; color:var(--green); font-weight:700; }
     .card-actions { display:grid; grid-template-columns:1fr 1fr; gap:7px; }
-    .btn-wa { background:#16a34a; color:#fff; padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; }
-    .btn-wa2 { background:#15803d; color:#fff; padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; }
-    .btn-wa-ae { background:var(--surface-2); border:1px solid var(--gold); color:var(--navy); padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; }
+    .btn-wa { background:#16a34a; color:#fff; padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; cursor:pointer; }
+    .btn-wa2 { background:#15803d; color:#fff; padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; cursor:pointer; }
+    .btn-wa-ae { background:var(--surface-2); border:1px solid var(--gold); color:var(--navy); padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; cursor:pointer; }
     .btn-call-row { background:var(--navy); color:#fff; padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; }
     .btn-pay-row { grid-column:span 2; background:linear-gradient(135deg,#b4831d,#7a5209); color:#fff; padding:8px; border-radius:9px; text-align:center; font-weight:700; font-size:0.84rem; }
 
@@ -177,7 +177,7 @@
     .footer-grid p { font-size:0.88rem; }
     .num-row { display:flex; align-items:center; justify-content:space-between; background:#1e293b; border:1px solid #334155; padding:8px 12px; border-radius:10px; margin-bottom:8px; color:#fff; font-weight:600; font-size:0.88rem; }
     .num-btns { display:flex; gap:6px; }
-    .mini-btn { padding:4px 9px; border-radius:6px; font-size:0.74rem; font-weight:700; color:#fff; }
+    .mini-btn { padding:4px 9px; border-radius:6px; font-size:0.74rem; font-weight:700; color:#fff; cursor:pointer; }
     .mini-wa { background:#16a34a; }
     .mini-call { background:#b48a28; }
     .social-row { display:flex; flex-wrap:wrap; gap:8px; margin-top:8px; }
@@ -337,8 +337,8 @@
         نوفّر ونصدّر جميع أنواع السيارات العالمية: تويوتا (Toyota)، لكزس (Lexus)، هيونداي (Hyundai)، كيا (Kia)، بي واي دي (BYD)، إم جي (MG)، شانجان (Changan)، جيلي (Geely)، شيري (Chery)، جيتور (Jetour)، هافال (Haval)، مرسيدس بنز (Mercedes-Benz)، بي إم دبليو (BMW)، أودي (Audi)، بورش (Porsche)، لاند روفر (Land Rover)، نيسان (Nissan)، مازدا (Mazda)، ميتسوبيشي (Mitsubishi)، هوندا (Honda)، فورد (Ford)، شيفروليه (Chevrolet)، جي إم سي (GMC)، جيب (Jeep) وغيرها.
       </p>
       <div class="hero-btns" style="justify-content: flex-start;">
-        <a href="https://wa.me" target="_blank" class="btn-primary" data-i18n="expBtnAe">واتساب دبي / الإمارات (الشراء والتصدير)</a>
-        <a href="https://wa.me" target="_blank" class="btn-outline" data-i18n="expBtnSy">واتساب سوريا (التأجير والمبيعات)</a>
+        <button type="button" onclick="openWhatsApp('971506781373', 'مرحباً، أرغب بالاستفسار عن شراء / استيراد وتصدير سيارة')" class="btn-primary" data-i18n="expBtnAe">واتساب دبي / الإمارات (الشراء والتصدير)</button>
+        <button type="button" onclick="openWhatsApp('963982504050', 'مرحباً، أرغب بالاستفسار عن تأجير أو شراء سيارة في سوريا')" class="btn-outline" data-i18n="expBtnSy">واتساب سوريا (التأجير والمبيعات)</button>
       </div>
     </div>
   </section>
@@ -453,7 +453,7 @@
         <div class="num-row">
           <span dir="ltr">00971 50 678 1373</span>
           <div class="num-btns">
-            <a href="https://wa.me" target="_blank" class="mini-btn mini-wa">واتساب دبي</a>
+            <a href="javascript:void(0)" onclick="openWhatsApp('971506781373', 'مرحباً، أتواصل معكم عبر موقع الرسلان لتجارة وتأجير السيارات')" class="mini-btn mini-wa">واتساب دبي</a>
             <a href="tel:+971506781373" class="mini-btn mini-call">اتصال</a>
           </div>
         </div>
@@ -468,14 +468,14 @@
         <div class="num-row">
           <span dir="ltr">00963 982 504 050</span>
           <div class="num-btns">
-            <a href="https://wa.me" target="_blank" class="mini-btn mini-wa">واتساب</a>
+            <a href="javascript:void(0)" onclick="openWhatsApp('963982504050', 'مرحباً، أتواصل معكم عبر موقع الرسلان لتجارة وتأجير السيارات')" class="mini-btn mini-wa">واتساب</a>
             <a href="tel:+963982504050" class="mini-btn mini-call">اتصال</a>
           </div>
         </div>
         <div class="num-row">
           <span dir="ltr">00963 984 307 849</span>
           <div class="num-btns">
-            <a href="https://wa.me" target="_blank" class="mini-btn mini-wa">واتساب</a>
+            <a href="javascript:void(0)" onclick="openWhatsApp('963984307849', 'مرحباً، أتواصل معكم عبر موقع الرسلان لتجارة وتأجير السيارات')" class="mini-btn mini-wa">واتساب</a>
             <a href="tel:+963984307849" class="mini-btn mini-call">اتصال</a>
           </div>
         </div>
@@ -507,6 +507,14 @@
     var ALL_EXTS = [".jpg", ".jpeg", ".png", ".webp"];
     var NEW_CARS_PICS = [];
 
+    /* دالة موحدة تفتح واتساب مباشرة بالصيغة الرسمية دون أي خطأ */
+    function openWhatsApp(phone, messageText) {
+      var cleanPhone = String(phone).replace(/[^0-9]/g, "");
+      var encodedMsg = encodeURIComponent(messageText || "");
+      var waUrl = "https://whatsapp.com" + cleanPhone + "&text=" + encodedMsg;
+      window.open(waUrl, "_blank");
+    }
+
     var CARS = [
       { id: 1, folder: "yaris1", section: "rent", category: "sedan", status: "available", paymentLink: "", nameAr: "تويوتا ياريس 2026 (1)", nameEn: "Toyota Yaris 2026 (1)", cityAr: "دمشق", cityEn: "Damascus", price: 40, year: 2026, fuelAr: "بنزين", fuelEn: "Petrol", gearAr: "أوتوماتيك", gearEn: "Automatic", seats: 5, validPics: [] },
       { id: 2, folder: "yaris2", section: "rent", category: "sedan", status: "available", paymentLink: "", nameAr: "تويوتا ياريس 2026 (2)", nameEn: "Toyota Yaris 2026 (2)", cityAr: "دمشق", cityEn: "Damascus", price: 40, year: 2026, fuelAr: "بنزين", fuelEn: "Petrol", gearAr: "أوتوماتيك", gearEn: "Automatic", seats: 5, validPics: [] },
@@ -522,7 +530,7 @@
     ];
 
     function cleanBase(path) {
-      return path.replace(/(\.(jpg|jpeg|png|webp))+\$/i, "");
+      return path.replace(/(\.(jpg|jpeg|png|webp))+$/i, "");
     }
 
     function smartImgError(img) {
@@ -634,4 +642,406 @@
       var contact = document.getElementById("fbContact").value || "N/A";
       var rating = document.getElementById("fbRating").value;
       var msg = document.getElementById("fbMsg").value || "";
-      var text = encode
+      var text = "تقييم / طلب جديد من الموقع:\nالاسم والبلد: " + name + "\nالتواصل: " + contact + "\nالتقييم/النوع: " + rating + "\nالرسالة: " + msg;
+      openWhatsApp(AE1, text);
+    }
+
+    function handleSectionFilter() {
+      var sec = document.getElementById("filterSection").value;
+      if (sec === "sale") {
+        setSlide(1);
+        var expEl = document.getElementById("export");
+        if (expEl) expEl.scrollIntoView({ behavior: "smooth" });
+      }
+      renderCars();
+    }
+
+    function checkDirectExportIntent() {
+      var hash = (window.location.hash || "").toLowerCase();
+      var search = (window.location.search || "").toLowerCase();
+      if (hash === "#export" || search.indexOf("export") !== -1 || search.indexOf("buy") !== -1 || search.indexOf("dubai") !== -1) {
+        setSlide(1);
+        setTimeout(function() {
+          var expEl = document.getElementById("export");
+          if (expEl) expEl.scrollIntoView({ behavior: "smooth" });
+        }, 300);
+      }
+    }
+
+    var lang = "ar";
+    var currentSlide = 0;
+    var activeGallery = [];
+    var galleryIdx = 0;
+
+    var I18N = {
+      ar: {
+        navFleet: "استئجار سيارات في سوريا",
+        navNewCars: "السيارات الجديدة",
+        navReviews: "تقييمات العملاء",
+        navAbout: "من نحن",
+        navExport: "استيراد وتصدير السيارات",
+        navContact: "تواصل معنا",
+        langToggle: "English",
+        slides: [
+          {
+            badge: "الرسلان لتجارة وتأجير السيارات",
+            title: "استئجار سيارات في سوريا وشراء واستيراد وتصدير جميع أنواع السيارات",
+            desc: "أسطول حديث للتأجير في دمشق وحلب وإدلب ومطار دمشق الدولي، وشحن وتصدير دولي من دبي والصين وأمريكا وأوروبا إلى أفريقيا وآسيا والعالم.",
+            btn1: "🚗 استئجار سيارة في سوريا",
+            btn2: "🌍 شراء واستيراد وتصدير سيارات"
+          },
+          {
+            badge: "دبي • آسيا • أفريقيا • أمريكا • أوروبا • الصين",
+            title: "شراء واستيراد وتصدير جميع أنواع السيارات إلى جميع أنحاء العالم",
+            desc: "توريد وشحن جميع أنواع السيارات الحديثة والمستعملة من دبي والصين وأمريكا وأوروبا وآسيا إلى أفريقيا وسوريا وكافة دول العالم.",
+            btn1: "🌍 انتقل إلى قسم الاستيراد والتصدير",
+            btn2: "🖼️ معرض السيارات الجديدة"
+          }
+        ],
+        pill0: "1. استئجار سيارات في سوريا",
+        pill1: "2. شراء واستيراد وتصدير جميع أنواع السيارات",
+        lblSection: "الخدمة المطلوبة",
+        optRent: "استئجار سيارة في سوريا",
+        optSale: "شراء / استيراد وتصدير سيارة",
+        lblCity: "المدينة / المطار (سوريا)",
+        optAllCities: "جميع المدن والمطارات",
+        optDamascus: "دمشق / مطار دمشق الدولي",
+        optAleppo: "حلب / مطار حلب الدولي",
+        optIdlib: "إدلب",
+        lblCat: "فئة السيارة",
+        optAllCats: "جميع الفئات",
+        optSedan: "سيدان اقتصادية",
+        optSuv: "دفع رباعي (SUV)",
+        optVan: "فان عائلي",
+        lblDays: "عدد أيام الإيجار (لحساب التكلفة)",
+        fleetHeading: "أسطول السيارات المتاح للإيجار في سوريا",
+        clickPhotoHint: "اضغط على صورة أي سيارة لتصفح جميع صورها",
+        newCarsHeading: "معرض السيارات الجديدة (للشراء والتصدير)",
+        newCarsHint: "اضغط على أي صورة لتكبيرها وتصفح المعرض",
+        available: "متاح الآن",
+        booked: "محجوز حالياً",
+        perDay: "/ يوم",
+        totalFor: "الإجمالي لـ",
+        daysWord: "أيام:",
+        waSy1: "واتساب سوريا 1",
+        waSy2: "واتساب سوريا 2",
+        waAe: "واتساب دبي",
+        callNow: "اتصال مباشر",
+        payOnline: "💳 احجز وادفع أونلاين",
+        viewPhotos: "📷 الصور",
+        founderName: "مهند أحمد رسلان",
+        founderRole: "المؤسس والمدير العام",
+        aboutTitle: "من نحن | خبرة عالمية تُصنع الفارق",
+        aboutP1: "يقود مهند أحمد رسلان — خريج جامعة حلب عام 2007 — شركة الرسلان لتجارة وتأجير السيارات بإرث مهني يتجاوز 20 عامًا في صميم صناعة السيارات العالمية من خلال مجموعة غسان عبود للسيارات، أحد أبرز عمالقة تجارة وتصدير السيارات في دبي والعالم.",
+        aboutP2: "بفضل خبرة قيادية شاملة جمعت بين إدارة المشتريات، والحسابات، والمبيعات، نمنح عملاءنا في دبي وآسيا وأفريقيا وأمريكا وأوروبا والصين وسوريا أعلى معايير الموثوقية والأسعار التنافسية.",
+        pil0: "🎓 خريج جامعة حلب — دفعة 2007",
+        pil1: "🏢 +20 عامًا في مجموعة غسان عبود للسيارات",
+        pil2: "🌍 دبي • آسيا • أفريقيا • أمريكا • أوروبا • الصين",
+        pil3: "📊 الدقة المالية والحسابات",
+        pil4: "🤝 المبيعات وخدمة العملاء",
+        expBadge: "دبي • آسيا • أفريقيا • أمريكا • أوروبا • الصين",
+        expTitle: "شراء واستيراد وتصدير جميع أنواع السيارات إلى جميع أنحاء العالم",
+        expLi1: "✅ بيع وشراء واستيراد وتصدير جميع أنواع السيارات الجديدة والمستعملة بمواصفات خليجية وصينية وكورية وأمريكية وأوروبية.",
+        expLi2: "✅ شحن مباشر وآمن من دبي (ميناء جبل علي ودوكامز) والصين وأمريكا وأوروبا وآسيا إلى كافة موانئ أفريقيا وسوريا ودول العالم.",
+        expLi3: "✅ إنجاز كامل لشهادات التصدير (VCC)، الفحص الفني، التخليص الجمركي، والحاويات عبر فريقنا في دبي وسوريا.",
+        expBrands: "نوفّر ونصدّر جميع أنواع السيارات العالمية: تويوتا (Toyota)، لكزس (Lexus)، هيونداي (Hyundai)، كيا (Kia)، بي واي دي (BYD)، إم جي (MG)، شانجان (Changan)، جيلي (Geely)، شيري (Chery)، جيتور (Jetour)، هافال (Haval)، مرسيدس بنز (Mercedes-Benz)، بي إم دبليو (BMW)، أودي (Audi)، بورش (Porsche)، لاند روفر (Land Rover)، نيسان (Nissan)، مازدا (Mazda)، ميتسوبيشي (Mitsubishi)، هوندا (Honda)، فورد (Ford)، شيفروليه (Chevrolet)، جي إم سي (GMC)، جيب (Jeep) وغيرها.",
+        expBtnAe: "واتساب دبي / الإمارات (الشراء والتصدير)",
+        expBtnSy: "واتساب سوريا (التأجير والمبيعات)",
+        termsHeading: "شروط تأجير السيارات وتنظيم العقود في سوريا",
+        termsSub: "ضوابط واضحة لحفظ حقوق الطرفين وتسهيل استلام المركبة",
+        t1Title: "🪪 1. الوثائق الثبوتية المطلوبة",
+        t1Desc: "للمقيمين في سوريا: البطاقة الشخصية (الهوية) سارية المفعول. للمغتربين والزوار: جواز سفر ساري المفعول مع ختم الدخول النظامي إلى الأراضي السورية.",
+        t2Title: "🚗 2. رخصة القيادة (شهادة السواقة)",
+        t2Desc: "إبراز شهادة سواقة سورية سارية المفعول للمقيمين، أو رخصة قيادة دولية / صادرة من بلد الإقامة سارية المفعول للزوار والمغتربين.",
+        t3Title: "🎂 3. السن القانوني وخبرة القيادة",
+        t3Desc: "ألا يقل عمر المستأجر عن 21 عامًا (و25 عامًا لسيارات الدفع الرباعي والفارهة) مع خبرة قيادة لا تقل عن سنة واحدة.",
+        t4Title: "💵 4. الدفعة المالية والوديعة المستردة",
+        t4Desc: "سداد قيمة الإيجار المتفق عليها عند الاستلام، مع إيداع مبلغ ضمان (وديعة مستردة) تُعاد بالكامل فور تسليم السيارة بحالتها السليمة.",
+        t5Title: "⛽ 5. سياسة الوقود والاستخدام",
+        t5Desc: "تُسلَّم السيارة بمستوى وقود محدد وتُعاد بنفس المستوى، ويُمنع السفر بالمركبة خارج الحدود السورية أو تسليمها لسائق غير مسجل في العقد.",
+        t6Title: "🛡️ 6. التأخير والحوادث والصيانة",
+        t6Desc: "تُمنح فترة سماح ساعة واحدة عند التسليم، وفي حال وقوع أي حادث أو عطل يجب إبلاغ المكتب فورًا وإحضار ضبط شرطة رسمي.",
+        revHeading: "تقييمات ورضا العملاء | Customer Reviews",
+        revScore: "⭐ 4.9 / 5 بناءً على تجارب عملائنا في سوريا ودبي وأفريقيا",
+        r1Name: "سامر الحلبي — دمشق / مطار دمشق الدولي",
+        r1Text: "استلمت سيارة تويوتا كورولا 2025 فور وصولي إلى مطار دمشق الدولي؛ نظافة ممتازة والتزام تام بالمواعيد والأسعار المتفق عليها.",
+        r2Name: "Chukwuma Okafor — Lagos, Nigeria (Dubai Export)",
+        r2Text: "Smooth export of 3 Toyota and Hyundai vehicles from Jebel Ali Dubai to Lagos. Transparent inspection, fast VCC paperwork, and reliable shipping.",
+        r3Name: "طارق المنصور — دبي / الإمارات",
+        r3Text: "خبرة الأستاذ مهند رسلان واضحة في دقة التعامل وسرعة توفير السيارات الصينية واليابانية للتصدير بأفضل الأسعار.",
+        fbTitle: "شاركنا تقييمك أو أرسل طلبك مباشرة",
+        fbSub: "اترك اسمك وبيانات تواصلك وسنرد عليك في أسرع وقت عبر الإيميل أو واتساب.",
+        fbNameLbl: "الاسم الكامل والبلد",
+        fbContactLbl: "البريد الإلكتروني أو رقم واتساب",
+        fbRateLbl: "التقييم / نوع الطلب",
+        fbMsgLbl: "رسالتك أو تقييمك",
+        fbBtnEmail: "📧 إرسال للإيميل",
+        fbBtnWa: "💬 إرسال واتساب",
+        footAbout: "بإدارة مهند أحمد رسلان — مركزنا العالمي في دبي لاستيراد وتصدير جميع أنواع السيارات (آسيا، أفريقيا، أمريكا، أوروبا، الصين) وخدماتنا في سوريا لتأجير السيارات في دمشق وحلب وإدلب ومطار دمشق الدولي.",
+        footAe: "تواصل دبي / الإمارات (استيراد وتصدير عالمي)",
+        footSy: "أرقام تواصل سوريا (تأجير ومبيعات)"
+      },
+      en: {
+        navFleet: "Car Rental Syria",
+        navNewCars: "New Cars",
+        navReviews: "Reviews",
+        navAbout: "About Us",
+        navExport: "Import & Export Cars",
+        navContact: "Contact Us",
+        langToggle: "العربية",
+        slides: [
+          {
+            badge: "Al Raslan Cars Trading & Rental",
+            title: "Car Rental in Syria & Global Import/Export of All Types of Cars",
+            desc: "Modern rental fleet in Damascus, Aleppo, Idlib & Damascus Airport, plus global shipping from Dubai, China, America & Europe to Africa, Asia & worldwide.",
+            btn1: "🚗 Rent a Car in Syria",
+            btn2: "🌍 Buy, Import & Export Cars"
+          },
+          {
+            badge: "Dubai • Asia • Africa • America • Europe • China",
+            title: "Buying, Importing & Exporting All Types of Cars Worldwide",
+            desc: "Sourcing and shipping all new and used vehicles from Dubai, China, America, Europe & Asia to Africa, Syria & worldwide destinations.",
+            btn1: "🌍 Go to Import & Export Section",
+            btn2: "🖼️ View New Cars Gallery"
+          }
+        ],
+        pill0: "1. Car Rental in Syria",
+        pill1: "2. Buy, Import & Export All Types of Cars",
+        lblSection: "Service Needed",
+        optRent: "Rent a Car in Syria",
+        optSale: "Buy / Import & Export a Car",
+        lblCity: "City / Airport (Syria)",
+        optAllCities: "All Cities & Airports",
+        optDamascus: "Damascus / Damascus Airport",
+        optAleppo: "Aleppo / Aleppo Airport",
+        optIdlib: "Idlib",
+        lblCat: "Vehicle Type",
+        optAllCats: "All Types",
+        optSedan: "Economy Sedan",
+        optSuv: "SUV / 4x4",
+        optVan: "Family Van",
+        lblDays: "Rental Days (Cost Estimator)",
+        fleetHeading: "Available Fleet for Rent in Syria",
+        clickPhotoHint: "Click any car photo to browse all pictures",
+        newCarsHeading: "New Cars Gallery (For Purchase & Export)",
+        newCarsHint: "Click any photo to zoom and browse the gallery",
+        available: "Available",
+        booked: "Booked",
+        perDay: "/ day",
+        totalFor: "Total for",
+        daysWord: "days:",
+        waSy1: "Syria WhatsApp 1",
+        waSy2: "Syria WhatsApp 2",
+        waAe: "Dubai WhatsApp",
+        callNow: "Direct Call",
+        payOnline: "💳 Book & Pay Online",
+        viewPhotos: "📷 Photos",
+        founderName: "Mohannad Ahmad Raslan",
+        founderRole: "Founder & General Manager",
+        aboutTitle: "About Us | Global Expertise That Makes the Difference",
+        aboutP1: "Mohannad Ahmad Raslan — a 2007 graduate of the University of Aleppo — leads Al Raslan Cars Trading & Rental with over 20 years of executive experience in the global automotive industry through Ghassan Aboud Cars, one of the leading automotive trading and export giants in Dubai and worldwide.",
+        aboutP2: "Backed by comprehensive leadership across Procurement, Accounting, and Sales, we deliver exceptional reliability, financial precision, and competitive pricing across Dubai, Asia, Africa, America, Europe, China, and Syria.",
+        pil0: "🎓 University of Aleppo Graduate — Class of 2007",
+        pil1: "🏢 20+ Years at Ghassan Aboud Cars",
+        pil2: "🌍 Dubai • Asia • Africa • America • Europe • China",
+        pil3: "📊 Financial Precision & Accounting",
+        pil4: "🤝 Sales & Executive Client Care",
+        expBadge: "Dubai • Asia • Africa • America • Europe • China",
+        expTitle: "Buying, Importing & Exporting All Types of Cars Worldwide",
+        expLi1: "✅ Buying, selling, importing & exporting all types of new and used cars in GCC, Chinese, Korean, American & European specifications.",
+        expLi2: "✅ Direct, secure shipping from Dubai (Jebel Ali Port & Ducamz), China, America, Europe & Asia to all African ports, Syria & worldwide.",
+        expLi3: "✅ Full handling of Dubai export certificates (VCC), technical inspection, customs clearance & container/RoRo shipping via our teams in Dubai and Syria.",
+        expBrands: "We supply & export all types of vehicles worldwide: Toyota, Lexus, Hyundai, Kia, BYD, MG, Changan, Geely, Chery, Jetour, Haval, Mercedes-Benz, BMW, Audi, Porsche, Land Rover, Nissan, Mazda, Mitsubishi, Honda, Ford, Chevrolet, GMC, Jeep & more.",
+        expBtnAe: "Dubai / UAE WhatsApp (Purchase & Export)",
+        expBtnSy: "Syria WhatsApp (Rental & Sales)",
+        termsHeading: "Car Rental Terms & Contract Regulations in Syria",
+        termsSub: "Clear guidelines protecting both parties and ensuring smooth vehicle handover",
+        t1Title: "🪪 1. Required Identification Documents",
+        t1Desc: "For residents in Syria: Valid Syrian National ID card. For expats & visitors: Valid passport with official entry stamp into Syria.",
+        t2Title: "🚗 2. Valid Driving License",
+        t2Desc: "Valid Syrian driving license for residents, or an International Driving Permit / valid home-country license for visitors and expats.",
+        t3Title: "🎂 3. Minimum Age & Driving Experience",
+        t3Desc: "Renter must be at least 21 years old (25 years for SUVs and luxury vehicles) with at least 1 year of driving experience.",
+        t4Title: "💵 4. Rental Payment & Refundable Deposit",
+        t4Desc: "Full rental fee is payable upon handover, along with a refundable security deposit returned in full upon safe vehicle return.",
+        t5Title: "⛽ 5. Fuel & Usage Policy",
+        t5Desc: "Vehicles are delivered with a specific fuel level and must be returned at the same level. Cross-border travel or unauthorized drivers are prohibited.",
+        t6Title: "🛡️ 6. Delays, Accidents & Maintenance",
+        t6Desc: "A 1-hour grace period applies on return. Any accident or breakdown must be reported immediately with an official police report.",
+        revHeading: "Customer Reviews & Satisfaction | تقييمات ورضا العملاء",
+        revScore: "⭐ 4.9 / 5 Based on client experiences in Syria, Dubai & Africa",
+        r1Name: "Samer Al-Halabi — Damascus / Damascus Airport",
+        r1Text: "Picked up a 2025 Toyota Corolla right upon arrival at Damascus International Airport. Spotless car, punctual service, and transparent pricing.",
+        r2Name: "Chukwuma Okafor — Lagos, Nigeria (Dubai Export)",
+        r2Text: "Smooth export of 3 Toyota and Hyundai vehicles from Jebel Ali Dubai to Lagos. Transparent inspection, fast VCC paperwork, and reliable shipping.",
+        r3Name: "Tariq Al-Mansour — Dubai, UAE",
+        r3Text: "Mr. Mohannad Raslan's 20+ years of experience shines through in fast sourcing of Chinese and Japanese cars for export at unbeatable rates.",
+        fbTitle: "Share Your Review or Send an Inquiry",
+        fbSub: "Leave your name and contact details and we will reply promptly via Email or WhatsApp.",
+        fbNameLbl: "Full Name & Country",
+        fbContactLbl: "Email Address or WhatsApp Number",
+        fbRateLbl: "Rating / Inquiry Type",
+        fbMsgLbl: "Your Review or Vehicle Request",
+        fbBtnEmail: "📧 Send via Email",
+        fbBtnWa: "💬 Send via WhatsApp",
+        footAbout: "Led by Mohannad Ahmad Raslan — Our global hub in Dubai handles import & export of all types of cars (Asia, Africa, America, Europe, China), alongside modern car rental services in Damascus, Aleppo, Idlib & Damascus Airport.",
+        footAe: "Dubai / UAE Contact (Global Import & Export)",
+        footSy: "Syria Contact Numbers (Rental & Sales)"
+      }
+    };
+
+    function setSlide(idx) {
+      currentSlide = idx;
+      document.getElementById("imgRent").classList.toggle("active", idx === 0);
+      document.getElementById("imgExport").classList.toggle("active", idx === 1);
+      document.getElementById("vidRent").classList.toggle("active", idx === 0);
+      document.getElementById("vidExport").classList.toggle("active", idx === 1);
+      document.getElementById("pill0").classList.toggle("active", idx === 0);
+      document.getElementById("pill1").classList.toggle("active", idx === 1);
+
+      var s = I18N[lang].slides[idx];
+      document.getElementById("heroBadge").textContent = s.badge;
+      document.getElementById("heroTitle").textContent = s.title;
+      document.getElementById("heroDesc").textContent = s.desc;
+      document.getElementById("heroBtn1").textContent = s.btn1;
+      document.getElementById("heroBtn1").href = idx === 0 ? "#fleet" : "#export";
+      document.getElementById("heroBtn2").textContent = s.btn2;
+      document.getElementById("heroBtn2").href = idx === 0 ? "#export" : "#newcars";
+    }
+
+    setInterval(function() { setSlide(currentSlide === 0 ? 1 : 0); }, 9500);
+
+    function applyLanguage(targetLang) {
+      lang = targetLang;
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      var t = I18N[lang];
+      document.getElementById("langToggle").textContent = t.langToggle;
+      document.getElementById("pill0").textContent = t.pill0;
+      document.getElementById("pill1").textContent = t.pill1;
+      document.getElementById("aboutP1Text").textContent = t.aboutP1;
+      document.getElementById("aboutP2Text").textContent = t.aboutP2;
+      document.querySelectorAll("[data-i18n]").forEach(function(el) {
+        var key = el.getAttribute("data-i18n");
+        if (t[key]) el.textContent = t[key];
+      });
+      setSlide(currentSlide);
+      renderCars();
+      renderNewCars();
+    }
+
+    function toggleLang() {
+      applyLanguage(lang === "ar" ? "en" : "ar");
+    }
+
+    function autoDetectVisitorLanguage() {
+      var userLang = (navigator.language || navigator.userLanguage || "ar").toLowerCase();
+      if (userLang.indexOf("ar") !== 0) {
+        applyLanguage("en");
+      } else {
+        applyLanguage("ar");
+      }
+    }
+
+    function bookCarViaWa(carId, phone) {
+      var car = CARS.find(function(x) { return x.id === carId; });
+      if (!car) return;
+      var days = Math.max(1, parseInt(document.getElementById("rentDays").value) || 1);
+      var total = car.price * days;
+      var msg = lang === "ar"
+        ? "مرحباً، أرغب بحجز سيارة " + car.nameAr + " في " + car.cityAr + " لمدة " + days + " يوم (التكلفة التقديرية: $" + total + ")"
+        : "Hello, I would like to book " + car.nameEn + " in " + car.cityEn + " for " + days + " day(s) (Est. Total: $" + total + ")";
+      openWhatsApp(phone, msg);
+    }
+
+    function renderCars() {
+      var city = document.getElementById("filterCity").value;
+      var cat = document.getElementById("filterCat").value;
+      var days = Math.max(1, parseInt(document.getElementById("rentDays").value) || 1);
+      var t = I18N[lang];
+      var grid = document.getElementById("carsGrid");
+
+      var filtered = CARS.filter(function(c) {
+        if (city !== "all" && c.cityAr !== city) return false;
+        if (cat !== "all" && c.category !== cat) return false;
+        return true;
+      });
+
+      grid.innerHTML = filtered.map(function(c) {
+        var name = lang === "ar" ? c.nameAr : c.nameEn;
+        var cityLabel = lang === "ar" ? c.cityAr : c.cityEn;
+        var fuel = lang === "ar" ? c.fuelAr : c.fuelEn;
+        var gear = lang === "ar" ? c.gearAr : c.gearEn;
+        var isAvail = c.status === "available";
+        var total = c.price * days;
+        var firstBase = "images/" + c.folder + "/1";
+        var initialSrc = c.validPics.length > 0 ? c.validPics[0] : (firstBase + ".jpg");
+        var countLabel = c.validPics.length > 0 ? (t.viewPhotos + " (" + c.validPics.length + ")") : t.viewPhotos;
+
+        var html = '<div class="car-card">';
+        html += '<div class="car-img-wrap" onclick="openGallery(' + c.id + ')">';
+        html += '<img id="thumb-' + c.id + '" class="car-photo" src="' + initialSrc + '" data-base="' + firstBase + '" onerror="smartImgError(this)" alt="' + name + '" loading="lazy" />';
+        html += '<span class="badge-status ' + (isAvail ? 'status-available' : 'status-booked') + '">' + (isAvail ? t.available : t.booked) + '</span>';
+        html += '<span class="badge-city">📍 ' + cityLabel + '</span>';
+        html += '<span class="photo-count" id="cnt-' + c.id + '">' + countLabel + '</span>';
+        html += '</div>';
+        html += '<div class="car-body">';
+        html += '<h3 class="car-title">' + name + '</h3>';
+        html += '<div class="specs"><span>📅 ' + c.year + '</span><span>⚙️ ' + gear + '</span><span>⛽ ' + fuel + '</span><span>👥 ' + c.seats + '</span></div>';
+        html += '<div class="price-row">';
+        html += '<div class="price-val">$' + c.price + ' <small>' + (c.section === 'rent' ? t.perDay : '') + '</small></div>';
+        if (c.section === 'rent' && days > 1) {
+          html += '<div class="total-est">' + t.totalFor + ' ' + days + ' ' + t.daysWord + ' $' + total + '</div>';
+        }
+        html += '</div>';
+        html += '<div class="card-actions">';
+        html += '<a href="javascript:void(0)" onclick="bookCarViaWa(' + c.id + ', SY1)" class="btn-wa">💬 ' + t.waSy1 + '</a>';
+        html += '<a href="javascript:void(0)" onclick="bookCarViaWa(' + c.id + ', SY2)" class="btn-wa2">💬 ' + t.waSy2 + '</a>';
+        html += '<a href="javascript:void(0)" onclick="bookCarViaWa(' + c.id + ', AE1)" class="btn-wa-ae">🇦🇪 ' + t.waAe + '</a>';
+        html += '<a href="tel:+' + SY1 + '" class="btn-call-row">📞 ' + t.callNow + '</a>';
+        if (c.paymentLink) {
+          html += '<a href="' + c.paymentLink + '" target="_blank" class="btn-pay-row">' + t.payOnline + '</a>';
+        }
+        html += '</div></div></div>';
+        return html;
+      }).join("");
+    }
+
+    function openGallery(carId) {
+      var car = CARS.find(function(x) { return x.id === carId; });
+      if (!car) return;
+      if (car.validPics.length > 0) {
+        activeGallery = car.validPics.slice();
+      } else {
+        var thumb = document.getElementById("thumb-" + car.id);
+        activeGallery = [thumb ? thumb.src : ("images/" + car.folder + "/1.jpg")];
+      }
+      galleryIdx = 0;
+      document.getElementById("modalTitle").textContent = lang === "ar" ? car.nameAr : car.nameEn;
+      updateModal();
+      document.getElementById("galleryModal").classList.add("open");
+    }
+
+    function updateModal() {
+      var mImg = document.getElementById("modalImg");
+      mImg.src = activeGallery[galleryIdx];
+      document.getElementById("modalCounter").textContent = (galleryIdx + 1) + " / " + activeGallery.length;
+      document.getElementById("modalNav").style.display = activeGallery.length > 1 ? "flex" : "none";
+    }
+
+    function stepImg(dir) {
+      galleryIdx = (galleryIdx + dir + activeGallery.length) % activeGallery.length;
+      updateModal();
+    }
+
+    function closeModal() {
+      document.getElementById("galleryModal").classList.remove("open");
+    }
+
+    autoDetectVisitorLanguage();
+    discoverAllCarPhotos();
+    discoverNewCarsPhotos();
+    checkDirectExportIntent();
+  </script>
+</body>
+</html>
