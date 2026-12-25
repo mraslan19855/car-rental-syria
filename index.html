@@ -78,7 +78,6 @@
     .lang-btn { background:transparent; border:1px solid rgba(212,175,55,0.65); color:#ffffff; padding:5px 14px; border-radius:999px; cursor:pointer; font-weight:700; font-size:0.78rem; font-family:inherit; transition:all 0.2s; flex-shrink:0; }
     .lang-btn:hover { background:#d4af37; color:#0f172a; }
 
-    /* واجهة المقدمة الصافية والواضحة */
     .hero { position:relative; height:86vh; min-height:560px; max-height:820px; overflow:hidden; display:flex; align-items:center; justify-content:center; text-align:center; background:#0f172a; }
     .hero-bg-img,.hero video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0; transition:opacity 0.9s ease; }
     .hero-bg-img.active,.hero video.active { opacity:1; }
@@ -94,7 +93,6 @@
     .slide-pill { background:rgba(28,28,30,0.85); border:1px solid rgba(255,255,255,0.25); color:#fff; padding:6px 16px; border-radius:20px; cursor:pointer; font-size:0.8rem; font-weight:600; font-family:inherit; }
     .slide-pill.active { border-color:#d4af37; color:#0f172a; background:#d4af37; font-weight:700; }
 
-    /* صندوق الفلترة */
     .search-box { max-width:1180px; margin:-36px auto 44px; position:relative; z-index:10; background:var(--surface); border:1px solid var(--border); border-top:3px solid var(--gold); border-radius:16px; padding:20px; box-shadow:var(--shadow); display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:14px; align-items:end; }
     .field label { display:block; font-size:0.8rem; color:var(--navy); margin-bottom:5px; font-weight:700; }
     .field select,.field input,.field textarea { width:100%; padding:10px 12px; border-radius:10px; border:1px solid #cbd5e1; background:#fff; color:var(--navy); font-family:inherit; font-size:0.9rem; font-weight:600; }
@@ -147,7 +145,6 @@
     .pillars { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
     .pillar-tag { background:var(--surface-2); border:1px solid #cbd5e1; color:var(--navy); padding:5px 12px; border-radius:50px; font-size:0.81rem; font-weight:600; }
 
-    /* قسم الاستيراد والتصدير العالمي بالأسفل */
     .export-section { background:linear-gradient(rgba(15,23,42,0.78),rgba(15,23,42,0.88)),url('images/hero-export.jpg') center/cover no-repeat; border-top:3px solid var(--gold); border-bottom:3px solid var(--gold); padding:58px 20px; margin-bottom:54px; position:relative; z-index:1; }
     .export-inner { max-width:1180px; margin:auto; }
     .export-inner h2 { font-size:1.72rem; color:#fff; margin-bottom:12px; font-weight:800; }
@@ -232,10 +229,10 @@
   <section class="hero">
     <img id="imgRent" class="hero-bg-img active" src="images/hero-rent.jpg" data-base="images/hero-rent" onerror="smartImgError(this)" alt="استئجار سيارات في سوريا" />
     <img id="imgExport" class="hero-bg-img" src="images/hero-export.jpg" data-base="images/hero-export" onerror="smartImgError(this)" alt="شراء واستيراد وتصدير جميع أنواع السيارات" />
-    <video id="vidRent" class="active" autoplay muted loop playsinline>
+    <video id="vidRent" class="active" autoplay muted loop playsinline preload="metadata">
       <source src="images/video-rent.mp4" type="video/mp4" />
     </video>
-    <video id="vidExport" autoplay muted loop playsinline>
+    <video id="vidExport" autoplay muted loop playsinline preload="metadata">
       <source src="images/video-export.mp4" type="video/mp4" />
     </video>
     <div class="hero-overlay"></div>
@@ -509,7 +506,7 @@
     var SY1 = "963982504050";
     var SY2 = "963984307849";
     var AE1 = "971506781373";
-    var ALL_EXTS = [".jpg", ".jpeg", ".jpg.jpeg", ".jpg.jpg", ".png", ".webp"];
+    var ALL_EXTS = [".jpg", ".jpeg", ".png", ".webp"];
     var NEW_CARS_PICS = [];
 
     var CARS = [
@@ -541,52 +538,67 @@
       }
     }
 
-    function probeImage(base, extIdx, onSuccess) {
-      if (extIdx >= ALL_EXTS.length) return;
-      var url = base + ALL_EXTS[extIdx];
-      var tester = new Image();
-      tester.onload = function() { onSuccess(url); };
-      tester.onerror = function() { probeImage(base, extIdx + 1, onSuccess); };
-      tester.src = url;
+    /* فحص ذكي متسلسل يتوقف فوراً عند آخر صورة موجودة لمنع أي ضغط على الخادم */
+    function probeSequential(getPathFn, index, onFound, onStop) {
+      var extsToTry = [".jpg", ".jpeg", ".jpg.jpeg"];
+      var eIdx = 0;
+      function tryExt() {
+        if (eIdx >= extsToTry.length) {
+          if (onStop) onStop();
+          return;
+        }
+        var url = getPathFn(index) + extsToTry[eIdx];
+        var tester = new Image();
+        tester.onload = function() {
+          onFound(url);
+          probeSequential(getPathFn, index + 1, onFound, onStop);
+        };
+        tester.onerror = function() {
+          eIdx++;
+          tryExt();
+        };
+        tester.src = url;
+      }
+      tryExt();
     }
 
     function discoverAllCarPhotos() {
       CARS.forEach(function(car) {
-        var foundMap = {};
-        for (var num = 1; num <= 15; num++) {
-          (function(n) {
-            var base = "images/" + car.folder + "/" + n;
-            probeImage(base, 0, function(validUrl) {
-              foundMap[n] = validUrl;
-              var sortedKeys = Object.keys(foundMap).map(Number).sort(function(a, b) { return a - b; });
-              car.validPics = sortedKeys.map(function(k) { return foundMap[k]; });
-              var badge = document.getElementById("cnt-" + car.id);
-              if (badge) badge.textContent = I18N[lang].viewPhotos + " (" + car.validPics.length + ")";
-              var thumb = document.getElementById("thumb-" + car.id);
-              if (thumb && car.validPics.length > 0) thumb.src = car.validPics[0];
-            });
-          })(num);
-        }
+        probeSequential(
+          function(n) { return "images/" + car.folder + "/" + n; },
+          1,
+          function(validUrl) {
+            car.validPics.push(validUrl);
+            var badge = document.getElementById("cnt-" + car.id);
+            if (badge) badge.textContent = I18N[lang].viewPhotos + " (" + car.validPics.length + ")";
+            var thumb = document.getElementById("thumb-" + car.id);
+            if (thumb && car.validPics.length === 1) thumb.src = validUrl;
+          }
+        );
       });
     }
 
     function discoverNewCarsPhotos() {
-      var foundMap = {};
-      for (var num = 1; num <= 50; num++) {
-        (function(n) {
-          var patterns = ["images/newcars/1 (" + n + ")", "images/newcars/" + n];
-          patterns.forEach(function(base) {
-            probeImage(base, 0, function(validUrl) {
-              if (!foundMap[n]) {
-                foundMap[n] = validUrl;
-                var sortedKeys = Object.keys(foundMap).map(Number).sort(function(a, b) { return a - b; });
-                NEW_CARS_PICS = sortedKeys.map(function(k) { return foundMap[k]; });
+      probeSequential(
+        function(n) { return "images/newcars/1 (" + n + ")"; },
+        1,
+        function(validUrl) {
+          NEW_CARS_PICS.push(validUrl);
+          renderNewCars();
+        },
+        function() {
+          if (NEW_CARS_PICS.length === 0) {
+            probeSequential(
+              function(n) { return "images/newcars/" + n; },
+              1,
+              function(validUrl) {
+                NEW_CARS_PICS.push(validUrl);
                 renderNewCars();
               }
-            });
-          });
-        })(num);
-      }
+            );
+          }
+        }
+      );
     }
 
     function renderNewCars() {
