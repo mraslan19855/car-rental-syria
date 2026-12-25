@@ -121,11 +121,11 @@
     .price-val small { font-size:0.78rem; color:var(--muted); font-weight:600; }
     .total-est { font-size:0.8rem; color:var(--green); font-weight:700; }
     .card-actions { display:grid; grid-template-columns:1fr 1fr; gap:7px; }
-    .btn-wa { background:#16a34a; color:#fff; padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; cursor:pointer; }
-    .btn-wa2 { background:#15803d; color:#fff; padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; cursor:pointer; }
-    .btn-wa-ae { background:var(--surface-2); border:1px solid var(--gold); color:var(--navy); padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; cursor:pointer; }
-    .btn-call-row { background:var(--navy); color:#fff; padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; }
-    .btn-pay-row { grid-column:span 2; background:linear-gradient(135deg,#b4831d,#7a5209); color:#fff; padding:8px; border-radius:9px; text-align:center; font-weight:700; font-size:0.84rem; }
+    .btn-wa { background:#16a34a; color:#fff; padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; display:block; }
+    .btn-wa2 { background:#15803d; color:#fff; padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; display:block; }
+    .btn-wa-ae { background:var(--surface-2); border:1px solid var(--gold); color:var(--navy); padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; display:block; }
+    .btn-call-row { background:var(--navy); color:#fff; padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; display:block; }
+    .btn-pay-row { grid-column:span 2; background:linear-gradient(135deg,#b4831d,#7a5209); color:#fff; padding:8px; border-radius:9px; text-align:center; font-weight:700; font-size:0.84rem; display:block; }
 
     .newcars-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(255px,1fr)); gap:16px; }
     .newcar-item { position:relative; height:200px; border-radius:14px; overflow:hidden; background:#e2e8f0; border:1px solid var(--border); box-shadow:var(--shadow); cursor:pointer; transition:transform 0.25s ease, border-color 0.25s ease; }
@@ -177,7 +177,7 @@
     .footer-grid p { font-size:0.88rem; }
     .num-row { display:flex; align-items:center; justify-content:space-between; background:#1e293b; border:1px solid #334155; padding:8px 12px; border-radius:10px; margin-bottom:8px; color:#fff; font-weight:600; font-size:0.88rem; }
     .num-btns { display:flex; gap:6px; }
-    .mini-btn { padding:4px 9px; border-radius:6px; font-size:0.74rem; font-weight:700; color:#fff; cursor:pointer; }
+    .mini-btn { padding:4px 9px; border-radius:6px; font-size:0.74rem; font-weight:700; color:#fff; display:inline-block; }
     .mini-wa { background:#16a34a; }
     .mini-call { background:#b48a28; }
     .social-row { display:flex; flex-wrap:wrap; gap:8px; margin-top:8px; }
@@ -337,8 +337,8 @@
         نوفّر ونصدّر جميع أنواع السيارات العالمية: تويوتا (Toyota)، لكزس (Lexus)، هيونداي (Hyundai)، كيا (Kia)، بي واي دي (BYD)، إم جي (MG)، شانجان (Changan)، جيلي (Geely)، شيري (Chery)، جيتور (Jetour)، هافال (Haval)، مرسيدس بنز (Mercedes-Benz)، بي إم دبليو (BMW)، أودي (Audi)، بورش (Porsche)، لاند روفر (Land Rover)، نيسان (Nissan)، مازدا (Mazda)، ميتسوبيشي (Mitsubishi)، هوندا (Honda)، فورد (Ford)، شيفروليه (Chevrolet)، جي إم سي (GMC)، جيب (Jeep) وغيرها.
       </p>
       <div class="hero-btns" style="justify-content: flex-start;">
-        <button type="button" onclick="openWhatsApp('971506781373', 'مرحباً، أرغب بالاستفسار عن شراء / استيراد وتصدير سيارة')" class="btn-primary" data-i18n="expBtnAe">واتساب دبي / الإمارات (الشراء والتصدير)</button>
-        <button type="button" onclick="openWhatsApp('963982504050', 'مرحباً، أرغب بالاستفسار عن تأجير أو شراء سيارة في سوريا')" class="btn-outline" data-i18n="expBtnSy">واتساب سوريا (التأجير والمبيعات)</button>
+        <a id="btnExpAe" href="#" target="_blank" rel="noopener" class="btn-primary" data-i18n="expBtnAe">واتساب دبي / الإمارات (الشراء والتصدير)</a>
+        <a id="btnExpSy" href="#" target="_blank" rel="noopener" class="btn-outline" data-i18n="expBtnSy">واتساب سوريا (التأجير والمبيعات)</a>
       </div>
     </div>
   </section>
@@ -453,12 +453,12 @@
         <div class="num-row">
           <span dir="ltr">00971 50 678 1373</span>
           <div class="num-btns">
-            <a href="javascript:void(0)" onclick="openWhatsApp('971506781373', 'مرحباً، أتواصل معكم عبر موقع الرسلان لتجارة وتأجير السيارات')" class="mini-btn mini-wa">واتساب دبي</a>
+            <a id="footWaAe" href="#" target="_blank" rel="noopener" class="mini-btn mini-wa">واتساب دبي</a>
             <a href="tel:+971506781373" class="mini-btn mini-call">اتصال</a>
           </div>
         </div>
         <div class="social-row">
-          <a href="https://facebook.com" target="_blank" class="social-pill">📘 Facebook</a>
+          <a href="https://facebook.com" target="_blank" rel="noopener" class="social-pill">📘 Facebook</a>
           <span class="social-pill social-soon">📸 Instagram (قريباً)</span>
           <span class="social-pill social-soon">🎵 TikTok (قريباً)</span>
         </div>
@@ -468,14 +468,14 @@
         <div class="num-row">
           <span dir="ltr">00963 982 504 050</span>
           <div class="num-btns">
-            <a href="javascript:void(0)" onclick="openWhatsApp('963982504050', 'مرحباً، أتواصل معكم عبر موقع الرسلان لتجارة وتأجير السيارات')" class="mini-btn mini-wa">واتساب</a>
+            <a id="footWaSy1" href="#" target="_blank" rel="noopener" class="mini-btn mini-wa">واتساب</a>
             <a href="tel:+963982504050" class="mini-btn mini-call">اتصال</a>
           </div>
         </div>
         <div class="num-row">
           <span dir="ltr">00963 984 307 849</span>
           <div class="num-btns">
-            <a href="javascript:void(0)" onclick="openWhatsApp('963984307849', 'مرحباً، أتواصل معكم عبر موقع الرسلان لتجارة وتأجير السيارات')" class="mini-btn mini-wa">واتساب</a>
+            <a id="footWaSy2" href="#" target="_blank" rel="noopener" class="mini-btn mini-wa">واتساب</a>
             <a href="tel:+963984307849" class="mini-btn mini-call">اتصال</a>
           </div>
         </div>
@@ -504,14 +504,26 @@
     var SY1 = "963982504050";
     var SY2 = "963984307849";
     var AE1 = "971506781373";
-    var ALL_EXTS = [".jpg", ".jpeg", ".jpg.jpeg", ".png", ".webp"];
+    var ALL_EXTS = [".jpg", ".JPG", ".jpeg", ".JPEG", ".jpg.jpeg", ".png"];
     var NEW_CARS_PICS = [];
 
-    function openWhatsApp(phone, messageText) {
-      var cleanPhone = String(phone).replace(/[^0-9]/g, "");
-      var encodedMsg = encodeURIComponent(messageText || "");
-      var waUrl = "https://whatsapp.com" + cleanPhone + "&text=" + encodedMsg;
-      window.open(waUrl, "_blank");
+    function makeWaHref(phone, text) {
+      var p = String(phone).replace(/[^0-9]/g, "");
+      var m = encodeURIComponent(text || "");
+      return "https:" + "whatsapp.com" + p + "&text=" + m;
+    }
+
+    function initStaticWaLinks() {
+      var b1 = document.getElementById("btnExpAe");
+      var b2 = document.getElementById("btnExpSy");
+      var fAe = document.getElementById("footWaAe");
+      var fSy1 = document.getElementById("footWaSy1");
+      var fSy2 = document.getElementById("footWaSy2");
+      if (b1) b1.href = makeWaHref(AE1, "مرحباً، أرغب بالاستفسار عن شراء / استيراد وتصدير سيارة");
+      if (b2) b2.href = makeWaHref(SY1, "مرحباً، أرغب بالاستفسار عن تأجير أو شراء سيارة في سوريا");
+      if (fAe) fAe.href = makeWaHref(AE1, "مرحباً، أتواصل معكم عبر موقع الرسلان لتجارة وتأجير السيارات");
+      if (fSy1) fSy1.href = makeWaHref(SY1, "مرحباً، أتواصل معكم عبر موقع الرسلان لتجارة وتأجير السيارات");
+      if (fSy2) fSy2.href = makeWaHref(SY2, "مرحباً، أتواصل معكم عبر موقع الرسلان لتجارة وتأجير السيارات");
     }
 
     var CARS = [
@@ -538,17 +550,22 @@
       if (step < ALL_EXTS.length) {
         img.setAttribute("data-step", step + 1);
         img.src = base + ALL_EXTS[step];
+      } else if (base.indexOf("images/") === 0 && !img.getAttribute("data-root-tried")) {
+        img.setAttribute("data-root-tried", "1");
+        var rootBase = base.replace("images/", "");
+        img.setAttribute("data-base", rootBase);
+        img.setAttribute("data-step", "1");
+        img.src = rootBase + ".jpg";
       } else {
         img.onerror = null;
       }
     }
 
     function probeSmart(base, onOk) {
-      var exts = [".jpg", ".jpeg", ".jpg.jpeg", ".png", ".webp"];
       var i = 0;
       function next() {
-        if (i >= exts.length) return;
-        var url = base + exts[i++];
+        if (i >= ALL_EXTS.length) return;
+        var url = base + ALL_EXTS[i++];
         var img = new Image();
         img.onload = function() { onOk(url); };
         img.onerror = next;
@@ -558,48 +575,44 @@
     }
 
     function discoverAllCarPhotos() {
-      CARS.forEach(function(car, cIdx) {
-        setTimeout(function() {
-          var found = {};
-          for (var n = 1; n <= 10; n++) {
-            (function(num) {
-              probeSmart("images/" + car.folder + "/" + num, function(validUrl) {
-                found[num] = validUrl;
-                var keys = Object.keys(found).map(Number).sort(function(a, b) { return a - b; });
-                car.validPics = keys.map(function(k) { return found[k]; });
-                var badge = document.getElementById("cnt-" + car.id);
-                if (badge) badge.textContent = I18N[lang].viewPhotos + " (" + car.validPics.length + ")";
-                var thumb = document.getElementById("thumb-" + car.id);
-                if (thumb && car.validPics.length > 0) thumb.src = car.validPics[0];
-              });
-            })(n);
-          }
-        }, cIdx * 100);
+      CARS.forEach(function(car) {
+        var found = {};
+        for (var n = 1; n <= 8; n++) {
+          (function(num) {
+            probeSmart("images/" + car.folder + "/" + num, function(validUrl) {
+              found[num] = validUrl;
+              var keys = Object.keys(found).map(Number).sort(function(a, b) { return a - b; });
+              car.validPics = keys.map(function(k) { return found[k]; });
+              var badge = document.getElementById("cnt-" + car.id);
+              if (badge) badge.textContent = I18N[lang].viewPhotos + " (" + car.validPics.length + ")";
+              var thumb = document.getElementById("thumb-" + car.id);
+              if (thumb && car.validPics.length > 0) thumb.src = car.validPics[0];
+            });
+          })(n);
+        }
       });
     }
 
     function discoverNewCarsPhotos() {
       var found = {};
-      for (var n = 1; n <= 25; n++) {
+      for (var n = 1; n <= 20; n++) {
         (function(num) {
-          setTimeout(function() {
-            probeSmart("images/newcars/1 (" + num + ")", function(validUrl) {
-              if (!found[num]) {
-                found[num] = validUrl;
-                var keys = Object.keys(found).map(Number).sort(function(a, b) { return a - b; });
-                NEW_CARS_PICS = keys.map(function(k) { return found[k]; });
-                renderNewCars();
-              }
-            });
-            probeSmart("images/newcars/" + num, function(validUrl) {
-              if (!found[num]) {
-                found[num] = validUrl;
-                var keys = Object.keys(found).map(Number).sort(function(a, b) { return a - b; });
-                NEW_CARS_PICS = keys.map(function(k) { return found[k]; });
-                renderNewCars();
-              }
-            });
-          }, num * 40);
+          probeSmart("images/newcars/1 (" + num + ")", function(validUrl) {
+            if (!found[num]) {
+              found[num] = validUrl;
+              var keys = Object.keys(found).map(Number).sort(function(a, b) { return a - b; });
+              NEW_CARS_PICS = keys.map(function(k) { return found[k]; });
+              renderNewCars();
+            }
+          });
+          probeSmart("images/newcars/" + num, function(validUrl) {
+            if (!found[num]) {
+              found[num] = validUrl;
+              var keys = Object.keys(found).map(Number).sort(function(a, b) { return a - b; });
+              NEW_CARS_PICS = keys.map(function(k) { return found[k]; });
+              renderNewCars();
+            }
+          });
         })(n);
       }
     }
@@ -641,7 +654,7 @@
       var rating = document.getElementById("fbRating").value;
       var msg = document.getElementById("fbMsg").value || "";
       var text = "تقييم / طلب جديد من الموقع:\nالاسم والبلد: " + name + "\nالتواصل: " + contact + "\nالتقييم/النوع: " + rating + "\nالرسالة: " + msg;
-      openWhatsApp(AE1, text);
+      window.open(makeWaHref(AE1, text), "_blank");
     }
 
     function handleSectionFilter() {
@@ -941,17 +954,6 @@
       }
     }
 
-    function bookCarViaWa(carId, phone) {
-      var car = CARS.find(function(x) { return x.id === carId; });
-      if (!car) return;
-      var days = Math.max(1, parseInt(document.getElementById("rentDays").value) || 1);
-      var total = car.price * days;
-      var msg = lang === "ar"
-        ? "مرحباً، أرغب بحجز سيارة " + car.nameAr + " في " + car.cityAr + " لمدة " + days + " يوم (التكلفة التقديرية: $" + total + ")"
-        : "Hello, I would like to book " + car.nameEn + " in " + car.cityEn + " for " + days + " day(s) (Est. Total: $" + total + ")";
-      openWhatsApp(phone, msg);
-    }
-
     function renderCars() {
       var city = document.getElementById("filterCity").value;
       var cat = document.getElementById("filterCat").value;
@@ -975,6 +977,13 @@
         var firstBase = "images/" + c.folder + "/1";
         var initialSrc = c.validPics.length > 0 ? c.validPics[0] : (firstBase + ".jpg");
         var countLabel = c.validPics.length > 0 ? (t.viewPhotos + " (" + c.validPics.length + ")") : t.viewPhotos;
+        var msg = lang === "ar"
+          ? "مرحباً، أرغب بحجز سيارة " + c.nameAr + " في " + c.cityAr + " لمدة " + days + " يوم (التكلفة التقديرية: $" + total + ")"
+          : "Hello, I would like to book " + c.nameEn + " in " + c.cityEn + " for " + days + " day(s) (Est. Total: $" + total + ")";
+
+        var hrefSy1 = makeWaHref(SY1, msg);
+        var hrefSy2 = makeWaHref(SY2, msg);
+        var hrefAe1 = makeWaHref(AE1, msg);
 
         var html = '<div class="car-card">';
         html += '<div class="car-img-wrap" onclick="openGallery(' + c.id + ')">';
@@ -993,12 +1002,12 @@
         }
         html += '</div>';
         html += '<div class="card-actions">';
-        html += '<a href="javascript:void(0)" onclick="bookCarViaWa(' + c.id + ', SY1)" class="btn-wa">💬 ' + t.waSy1 + '</a>';
-        html += '<a href="javascript:void(0)" onclick="bookCarViaWa(' + c.id + ', SY2)" class="btn-wa2">💬 ' + t.waSy2 + '</a>';
-        html += '<a href="javascript:void(0)" onclick="bookCarViaWa(' + c.id + ', AE1)" class="btn-wa-ae">🇦🇪 ' + t.waAe + '</a>';
+        html += '<a href="' + hrefSy1 + '" target="_blank" rel="noopener" class="btn-wa">💬 ' + t.waSy1 + '</a>';
+        html += '<a href="' + hrefSy2 + '" target="_blank" rel="noopener" class="btn-wa2">💬 ' + t.waSy2 + '</a>';
+        html += '<a href="' + hrefAe1 + '" target="_blank" rel="noopener" class="btn-wa-ae">🇦🇪 ' + t.waAe + '</a>';
         html += '<a href="tel:+' + SY1 + '" class="btn-call-row">📞 ' + t.callNow + '</a>';
         if (c.paymentLink) {
-          html += '<a href="' + c.paymentLink + '" target="_blank" class="btn-pay-row">' + t.payOnline + '</a>';
+          html += '<a href="' + c.paymentLink + '" target="_blank" rel="noopener" class="btn-pay-row">' + t.payOnline + '</a>';
         }
         html += '</div></div></div>';
         return html;
@@ -1036,6 +1045,7 @@
       document.getElementById("galleryModal").classList.remove("open");
     }
 
+    initStaticWaLinks();
     autoDetectVisitorLanguage();
     discoverAllCarPhotos();
     discoverNewCarsPhotos();
