@@ -631,4 +631,7 @@
 
     function sendFeedbackWa() {
       var name = document.getElementById("fbName").value || "Visitor";
-      var contact = document.getElementById("fbContact").value ||
+      var contact = document.getElementById("fbContact").value || "N/A";
+      var rating = document.getElementById("fbRating").value;
+      var msg = document.getElementById("fbMsg").value || "";
+      var text = encode
