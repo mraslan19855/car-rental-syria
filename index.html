@@ -19,63 +19,24 @@
   <link rel="preconnect" href="https://gstatic.com" crossorigin />
   <link href="https://googleapis.com" rel="stylesheet" />
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": ["AutoDealer", "AutoRental"],
-        "@id": "https://carrentalsyria.com",
-        "name": "الرسلان لتجارة وتأجير السيارات | Al Raslan Cars Trading & Rental",
-        "alternateName": ["تأجير سيارات سوريا", "Car Rental Syria", "Dubai Car Export", "Global Car Import Export"],
-        "url": "https://carrentalsyria.com",
-        "logo": "https://carrentalsyria.com",
-        "image": "https://carrentalsyria.com",
-        "description": "الرسلان لتجارة وتأجير السيارات بإدارة مهند أحمد رسلان: استئجار سيارات في سوريا وشراء واستيراد وتصدير جميع أنواع السيارات عبر دبي وآسيا وأفريقيا وأمريكا وأوروبا والصين.",
-        "founder": { "@type": "Person", "name": "مهند أحمد رسلان | Mohannad Ahmad Raslan" },
-        "telephone": ["+971506781373", "+963982504050", "+963984307849"],
-        "email": "carsrentalsyria@gmail.com",
-        "priceRange": "$$",
-        "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "148" },
-        "areaServed": [
-          { "@type": "City", "name": "Dubai" },
-          { "@type": "Continent", "name": "Asia" },
-          { "@type": "Continent", "name": "Africa" },
-          { "@type": "Continent", "name": "North America" },
-          { "@type": "Continent", "name": "Europe" },
-          { "@type": "Country", "name": "China" },
-          { "@type": "Country", "name": "Syria" },
-          { "@type": "Place", "name": "Worldwide" }
-        ],
-        "sameAs": ["https://facebook.com"]
-      }
-    ]
-  }
-  </script>
-
   <style>
-    :root { --bg:#f8fafc; --surface:#ffffff; --surface-2:#f1f5f9; --navy:#0f172a; --navy-light:#1e293b; --gold:#c59b27; --gold-bright:#e5c158; --gold-deep:#8c6614; --text:#0f172a; --muted:#475569; --green:#059669; --red:#dc2626; --border:#e2e8f0; --shadow:0 8px 24px rgba(15,23,42,0.05); }
+    :root { --bg:#f8fafc; --surface:#ffffff; --surface-2:#f1f5f9; --navy:#0f172a; --gold:#c59b27; --gold-deep:#8c6614; --text:#0f172a; --muted:#475569; --green:#059669; --red:#dc2626; --border:#e2e8f0; --shadow:0 8px 24px rgba(15,23,42,0.05); }
     * { box-sizing:border-box; margin:0; padding:0; }
     html { scroll-behavior:smooth; }
-    body { font-family:'Cairo','Plus Jakarta Sans',sans-serif; background:var(--bg); color:var(--text); line-height:1.6; overflow-x:hidden; font-weight:400; }
+    body { font-family:'Cairo','Plus Jakarta Sans',sans-serif; background:var(--bg); color:var(--text); line-height:1.6; overflow-x:hidden; }
     a { text-decoration:none; color:inherit; }
 
-    .sr-seo-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
-
     .floating-header-wrap { position:fixed; top:14px; left:0; right:0; z-index:100; padding:0 18px; pointer-events:none; }
-    .pill-header { pointer-events:auto; max-width:1380px; margin:auto; background:rgba(24,24,26,0.92); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border:1px solid rgba(212,175,55,0.45); border-radius:999px; padding:7px 22px; display:flex; align-items:center; justify-content:space-between; gap:14px; box-shadow:0 10px 28px rgba(0,0,0,0.38); }
-
+    .pill-header { pointer-events:auto; max-width:1380px; margin:auto; background:rgba(24,24,26,0.92); backdrop-filter:blur(12px); border:1px solid rgba(212,175,55,0.45); border-radius:999px; padding:7px 22px; display:flex; align-items:center; justify-content:space-between; gap:14px; box-shadow:0 10px 28px rgba(0,0,0,0.38); }
     .brand-pill { display:flex; align-items:center; gap:12px; flex-shrink:0; }
-    .brand-logo-img { height:50px; width:auto; max-width:90px; border-radius:12px; border:1px solid rgba(212,175,55,0.65); object-fit:contain; background:#1c1c1e; flex-shrink:0; }
+    .brand-logo-img { height:50px; width:auto; max-width:90px; border-radius:12px; border:1px solid rgba(212,175,55,0.65); object-fit:contain; background:#1c1c1e; }
     .brand-names { display:flex; flex-direction:column; line-height:1.25; }
     .brand-ar { font-size:0.98rem; font-weight:800; color:#ffffff; }
     .brand-en { font-size:0.65rem; font-weight:600; color:#d4af37; letter-spacing:0.9px; text-transform:uppercase; margin-top:2px; }
-
     .nav-links { display:flex; align-items:center; gap:14px; font-weight:600; font-size:0.83rem; color:#f1f5f9; }
-    .nav-links a { padding:5px 9px; border-radius:20px; transition:color 0.2s, background 0.2s; }
+    .nav-links a { padding:5px 9px; border-radius:20px; transition:0.2s; }
     .nav-links a:hover { color:#fde047; background:rgba(255,255,255,0.08); }
-
-    .lang-btn { background:transparent; border:1px solid rgba(212,175,55,0.65); color:#ffffff; padding:5px 14px; border-radius:999px; cursor:pointer; font-weight:700; font-size:0.78rem; font-family:inherit; transition:all 0.2s; flex-shrink:0; }
+    .lang-btn { background:transparent; border:1px solid rgba(212,175,55,0.65); color:#ffffff; padding:5px 14px; border-radius:999px; cursor:pointer; font-weight:700; font-size:0.78rem; font-family:inherit; }
     .lang-btn:hover { background:#d4af37; color:#0f172a; }
 
     .hero { position:relative; height:86vh; min-height:560px; max-height:820px; overflow:hidden; display:flex; align-items:center; justify-content:center; text-align:center; background:#0f172a; }
@@ -85,7 +46,7 @@
     .hero-content { position:relative; z-index:2; max-width:860px; padding:20px; margin-top:28px; margin-bottom:32px; }
     .hero-badge { display:inline-block; background:rgba(28,28,30,0.88); border:1px solid #d4af37; color:#fde047; padding:5px 18px; border-radius:50px; font-size:0.84rem; font-weight:700; margin-bottom:14px; }
     .hero-content h1 { font-size:clamp(1.8rem,3.8vw,2.9rem); font-weight:800; color:#fff; margin-bottom:12px; text-shadow:0 3px 16px rgba(0,0,0,0.85); }
-    .hero-content p { font-size:clamp(0.98rem,1.7vw,1.14rem); color:#f8fafc; margin-bottom:26px; text-shadow:0 2px 10px rgba(0,0,0,0.85); font-weight:400; }
+    .hero-content p { font-size:clamp(0.98rem,1.7vw,1.14rem); color:#f8fafc; margin-bottom:26px; text-shadow:0 2px 10px rgba(0,0,0,0.85); }
     .hero-btns { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
     .btn-primary { background:linear-gradient(135deg,#d4af37,#9a6b12); color:#fff; padding:12px 28px; border-radius:999px; font-weight:700; border:none; cursor:pointer; display:inline-flex; align-items:center; gap:8px; font-family:inherit; font-size:0.95rem; box-shadow:0 6px 18px rgba(154,107,18,0.4); }
     .btn-outline { background:rgba(255,255,255,0.95); color:var(--navy); border:1.5px solid var(--gold); padding:11px 26px; border-radius:999px; font-weight:700; cursor:pointer; display:inline-flex; align-items:center; gap:8px; font-family:inherit; font-size:0.95rem; }
@@ -97,12 +58,11 @@
     .field label { display:block; font-size:0.8rem; color:var(--navy); margin-bottom:5px; font-weight:700; }
     .field select,.field input,.field textarea { width:100%; padding:10px 12px; border-radius:10px; border:1px solid #cbd5e1; background:#fff; color:var(--navy); font-family:inherit; font-size:0.9rem; font-weight:600; }
 
-    .fleet-wrapper { position:relative; padding:4px 0 20px; }
     .section { max-width:1240px; margin:0 auto 54px; padding:0 20px; position:relative; z-index:1; }
     .section-head { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:20px; }
     .section-head h2 { font-size:1.52rem; font-weight:800; color:var(--navy); }
     .cars-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:22px; }
-    .car-card { background:#ffffff; border:1px solid var(--border); border-radius:16px; overflow:hidden; transition:transform 0.25s,box-shadow 0.25s,border-color 0.25s; display:flex; flex-direction:column; box-shadow:var(--shadow); }
+    .car-card { background:#ffffff; border:1px solid var(--border); border-radius:16px; overflow:hidden; transition:0.25s; display:flex; flex-direction:column; box-shadow:var(--shadow); }
     .car-card:hover { transform:translateY(-4px); border-color:var(--gold); box-shadow:0 14px 32px rgba(15,23,42,0.1); }
     .car-img-wrap { position:relative; height:210px; background:#e2e8f0; cursor:pointer; overflow:hidden; }
     .car-img-wrap img.car-photo { width:100%; height:100%; object-fit:cover; transition:transform 0.4s; }
@@ -110,7 +70,6 @@
     .badge-status { position:absolute; top:10px; right:10px; padding:3px 11px; border-radius:20px; font-size:0.76rem; font-weight:700; }
     html[dir="ltr"] .badge-status { right:auto; left:10px; }
     .status-available { background:rgba(5,150,105,0.94); color:#fff; }
-    .status-booked { background:rgba(220,38,38,0.94); color:#fff; }
     .badge-city { position:absolute; bottom:10px; left:10px; background:rgba(255,255,255,0.94); border:1px solid var(--gold); color:var(--navy); padding:2px 9px; border-radius:8px; font-size:0.76rem; font-weight:700; }
     .photo-count { position:absolute; bottom:10px; right:10px; background:rgba(15,23,42,0.85); color:#fff; padding:2px 8px; border-radius:8px; font-size:0.74rem; font-weight:600; }
     .car-body { padding:16px; flex:1; display:flex; flex-direction:column; }
@@ -121,19 +80,15 @@
     .price-val small { font-size:0.78rem; color:var(--muted); font-weight:600; }
     .total-est { font-size:0.8rem; color:var(--green); font-weight:700; }
     .card-actions { display:grid; grid-template-columns:1fr 1fr; gap:7px; }
-    .btn-wa { background:#16a34a; color:#fff; padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; display:block; }
-    .btn-wa2 { background:#15803d; color:#fff; padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; display:block; }
-    .btn-wa-ae { background:var(--surface-2); border:1px solid var(--gold); color:var(--navy); padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; display:block; }
+    .btn-wa { background:#16a34a; color:#fff; padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; display:block; cursor:pointer; border:none; font-family:inherit; }
+    .btn-wa2 { background:#15803d; color:#fff; padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; display:block; cursor:pointer; border:none; font-family:inherit; }
+    .btn-wa-ae { background:var(--surface-2); border:1px solid var(--gold); color:var(--navy); padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; display:block; cursor:pointer; font-family:inherit; }
     .btn-call-row { background:var(--navy); color:#fff; padding:8px 6px; border-radius:9px; text-align:center; font-weight:600; font-size:0.79rem; display:block; }
-    .btn-pay-row { grid-column:span 2; background:linear-gradient(135deg,#b4831d,#7a5209); color:#fff; padding:8px; border-radius:9px; text-align:center; font-weight:700; font-size:0.84rem; display:block; }
 
     .newcars-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(255px,1fr)); gap:16px; }
-    .newcar-item { position:relative; height:200px; border-radius:14px; overflow:hidden; background:#e2e8f0; border:1px solid var(--border); box-shadow:var(--shadow); cursor:pointer; transition:transform 0.25s ease, border-color 0.25s ease; }
+    .newcar-item { position:relative; height:200px; border-radius:14px; overflow:hidden; background:#e2e8f0; border:1px solid var(--border); box-shadow:var(--shadow); cursor:pointer; transition:0.25s; }
     .newcar-item:hover { transform:translateY(-4px); border-color:var(--gold); }
-    .newcar-item img { width:100%; height:100%; object-fit:cover; transition:transform 0.4s ease; }
-    .newcar-item:hover img { transform:scale(1.06); }
-    .newcar-zoom-badge { position:absolute; bottom:8px; left:8px; background:rgba(15,23,42,0.78); color:#fde047; border:1px solid rgba(212,175,55,0.45); padding:2px 9px; border-radius:20px; font-size:0.72rem; font-weight:600; opacity:0; transition:opacity 0.25s ease; }
-    .newcar-item:hover .newcar-zoom-badge { opacity:1; }
+    .newcar-item img { width:100%; height:100%; object-fit:cover; }
 
     .about-card { background:#ffffff; border:1px solid var(--border); border-radius:18px; padding:30px; box-shadow:var(--shadow); display:grid; grid-template-columns:240px 1fr; gap:28px; align-items:center; }
     .about-logo-box { background:#1c1c1e; border:2px solid var(--gold); border-radius:16px; padding:20px 16px; text-align:center; color:#fff; }
@@ -145,7 +100,7 @@
     .pillars { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
     .pillar-tag { background:var(--surface-2); border:1px solid #cbd5e1; color:var(--navy); padding:5px 12px; border-radius:50px; font-size:0.81rem; font-weight:600; }
 
-    .export-section { background:linear-gradient(rgba(15,23,42,0.78),rgba(15,23,42,0.88)),url('images/hero-export.jpg') center/cover no-repeat; border-top:3px solid var(--gold); border-bottom:3px solid var(--gold); padding:58px 20px; margin-bottom:54px; position:relative; z-index:1; }
+    .export-section { background:linear-gradient(rgba(15,23,42,0.78),rgba(15,23,42,0.88)),url('images/hero-export.jpg') center/cover no-repeat; border-top:3px solid var(--gold); border-bottom:3px solid var(--gold); padding:58px 20px; margin-bottom:54px; }
     .export-inner { max-width:1180px; margin:auto; }
     .export-inner h2 { font-size:1.72rem; color:#fff; margin-bottom:12px; font-weight:800; }
     .export-list { list-style:none; margin-bottom:18px; }
@@ -171,13 +126,13 @@
     .form-grid { display:grid; gap:11px; }
     .form-btns { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:6px; }
 
-    footer { background:#0f172a; border-top:3px solid var(--gold); padding:42px 20px 22px; color:#cbd5e1; position:relative; z-index:1; }
+    footer { background:#0f172a; border-top:3px solid var(--gold); padding:42px 20px 22px; color:#cbd5e1; }
     .footer-grid { max-width:1240px; margin:auto; display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:24px; margin-bottom:22px; }
     .footer-grid h4 { color:#fde047; margin-bottom:10px; font-size:1rem; font-weight:700; }
     .footer-grid p { font-size:0.88rem; }
     .num-row { display:flex; align-items:center; justify-content:space-between; background:#1e293b; border:1px solid #334155; padding:8px 12px; border-radius:10px; margin-bottom:8px; color:#fff; font-weight:600; font-size:0.88rem; }
     .num-btns { display:flex; gap:6px; }
-    .mini-btn { padding:4px 9px; border-radius:6px; font-size:0.74rem; font-weight:700; color:#fff; display:inline-block; }
+    .mini-btn { padding:4px 9px; border-radius:6px; font-size:0.74rem; font-weight:700; color:#fff; display:inline-block; cursor:pointer; border:none; font-family:inherit; }
     .mini-wa { background:#16a34a; }
     .mini-call { background:#b48a28; }
     .social-row { display:flex; flex-wrap:wrap; gap:8px; margin-top:8px; }
@@ -197,18 +152,13 @@
 </head>
 <body>
 
-  <div class="sr-seo-only" aria-hidden="false">
-    <h2>الرسلان لتجارة وتأجير السيارات | استئجار سيارات في سوريا | شراء واستيراد وتصدير جميع أنواع السيارات</h2>
-    <p>استئجار سيارات في سوريا، تأجير سيارات دمشق، تأجير سيارات حلب، تأجير سيارات إدلب، إيجار سيارات مطار دمشق الدولي. شراء سيارات، بيع سيارات، استيراد وتصدير جميع أنواع السيارات من دبي إلى أفريقيا وآسيا وأمريكا وأوروبا والصين وسوريا وجميع أنحاء العالم. تويوتا Toyota، لكزس Lexus، هيونداي Hyundai، كيا Kia، بي واي دي BYD، إم جي MG، شانجان Changan، جيلي Geely، شيري Chery، جيتور Jetour، هافال Haval، مرسيدس بنز Mercedes-Benz، بي إم دبليو BMW، أودي Audi، بورش Porsche، لاند روفر Land Rover، نيسان Nissan، مازدا Mazda، ميتسوبيشي Mitsubishi، هوندا Honda، فورد Ford، شيفروليه Chevrolet، جي إم سي GMC، جيب Jeep.</p>
-  </div>
-
   <div class="floating-header-wrap">
     <header class="pill-header">
       <a href="#" class="brand-pill">
         <img class="brand-logo-img" src="images/logo.jpg" data-base="images/logo" onerror="smartImgError(this)" alt="شعار الرسلان لتجارة وتأجير السيارات" />
         <div class="brand-names">
-          <span class="brand-ar" id="navBrandAr">الرسلان لتجارة وتأجير السيارات</span>
-          <span class="brand-en" id="navBrandEn">AL RASLAN CARS TRADING &amp; RENTAL</span>
+          <span class="brand-ar">الرسلان لتجارة وتأجير السيارات</span>
+          <span class="brand-en">AL RASLAN CARS TRADING &amp; RENTAL</span>
         </div>
       </a>
 
@@ -284,45 +234,43 @@
     </div>
   </div>
 
-  <div class="fleet-wrapper">
-    <section class="section" id="fleet">
-      <div class="section-head">
-        <h2 data-i18n="fleetHeading">أسطول السيارات المتاح للإيجار في سوريا</h2>
-        <span style="color: var(--muted); font-size: 0.85rem; font-weight: 600;" data-i18n="clickPhotoHint">اضغط على صورة أي سيارة لتصفح جميع صورها</span>
-      </div>
-      <div class="cars-grid" id="carsGrid"></div>
-    </section>
+  <section class="section" id="fleet">
+    <div class="section-head">
+      <h2 data-i18n="fleetHeading">أسطول السيارات المتاح للإيجار في سوريا</h2>
+      <span style="color: var(--muted); font-size: 0.85rem; font-weight: 600;" data-i18n="clickPhotoHint">اضغط على صورة أي سيارة لتصفح جميع صورها</span>
+    </div>
+    <div class="cars-grid" id="carsGrid"></div>
+  </section>
 
-    <section class="section" id="newcars">
-      <div class="section-head">
-        <h2 data-i18n="newCarsHeading">معرض السيارات الجديدة (للشراء والتصدير)</h2>
-        <span style="color: var(--muted); font-size: 0.85rem; font-weight: 600;" data-i18n="newCarsHint">اضغط على أي صورة لتكبيرها وتصفح المعرض</span>
-      </div>
-      <div class="newcars-grid" id="newCarsGrid"></div>
-    </section>
+  <section class="section" id="newcars">
+    <div class="section-head">
+      <h2 data-i18n="newCarsHeading">معرض السيارات الجديدة (للشراء والتصدير)</h2>
+      <span style="color: var(--muted); font-size: 0.85rem; font-weight: 600;" data-i18n="newCarsHint">اضغط على أي صورة لتكبيرها وتصفح المعرض</span>
+    </div>
+    <div class="newcars-grid" id="newCarsGrid"></div>
+  </section>
 
-    <section class="section" id="about">
-      <div class="about-card">
-        <div class="about-logo-box">
-          <img src="images/logo.jpg" data-base="images/logo" onerror="smartImgError(this)" alt="شعار الرسلان لتجارة وتأجير السيارات" />
-          <strong data-i18n="founderName">مهند أحمد رسلان</strong>
-          <span data-i18n="founderRole">المؤسس والمدير العام</span>
-        </div>
-        <div class="about-text">
-          <h2 data-i18n="aboutTitle">من نحن | خبرة عالمية تُصنع الفارق</h2>
-          <p id="aboutP1Text"></p>
-          <p id="aboutP2Text"></p>
-          <div class="pillars">
-            <span class="pillar-tag" data-i18n="pil0">🎓 خريج جامعة حلب — دفعة 2007</span>
-            <span class="pillar-tag" data-i18n="pil1">🏢 +20 عامًا في مجموعة غسان عبود للسيارات</span>
-            <span class="pillar-tag" data-i18n="pil2">🌍 دبي • آسيا • أفريقيا • أمريكا • أوروبا • الصين</span>
-            <span class="pillar-tag" data-i18n="pil3">📊 الدقة المالية والحسابات</span>
-            <span class="pillar-tag" data-i18n="pil4">🤝 المبيعات وخدمة العملاء</span>
-          </div>
+  <section class="section" id="about">
+    <div class="about-card">
+      <div class="about-logo-box">
+        <img src="images/logo.jpg" data-base="images/logo" onerror="smartImgError(this)" alt="شعار الرسلان لتجارة وتأجير السيارات" />
+        <strong data-i18n="founderName">مهند أحمد رسلان</strong>
+        <span data-i18n="founderRole">المؤسس والمدير العام</span>
+      </div>
+      <div class="about-text">
+        <h2 data-i18n="aboutTitle">من نحن | خبرة عالمية تُصنع الفارق</h2>
+        <p id="aboutP1Text"></p>
+        <p id="aboutP2Text"></p>
+        <div class="pillars">
+          <span class="pillar-tag" data-i18n="pil0">🎓 خريج جامعة حلب — دفعة 2007</span>
+          <span class="pillar-tag" data-i18n="pil1">🏢 +20 عامًا في مجموعة غسان عبود للسيارات</span>
+          <span class="pillar-tag" data-i18n="pil2">🌍 دبي • آسيا • أفريقيا • أمريكا • أوروبا • الصين</span>
+          <span class="pillar-tag" data-i18n="pil3">📊 الدقة المالية والحسابات</span>
+          <span class="pillar-tag" data-i18n="pil4">🤝 المبيعات وخدمة العملاء</span>
         </div>
       </div>
-    </section>
-  </div>
+    </div>
+  </section>
 
   <section class="export-section" id="export">
     <div class="export-inner">
@@ -337,8 +285,8 @@
         نوفّر ونصدّر جميع أنواع السيارات العالمية: تويوتا (Toyota)، لكزس (Lexus)، هيونداي (Hyundai)، كيا (Kia)، بي واي دي (BYD)، إم جي (MG)، شانجان (Changan)، جيلي (Geely)، شيري (Chery)، جيتور (Jetour)، هافال (Haval)، مرسيدس بنز (Mercedes-Benz)، بي إم دبليو (BMW)، أودي (Audi)، بورش (Porsche)، لاند روفر (Land Rover)، نيسان (Nissan)، مازدا (Mazda)، ميتسوبيشي (Mitsubishi)، هوندا (Honda)، فورد (Ford)، شيفروليه (Chevrolet)، جي إم سي (GMC)، جيب (Jeep) وغيرها.
       </p>
       <div class="hero-btns" style="justify-content: flex-start;">
-        <a id="btnExpAe" href="#" target="_blank" rel="noopener" class="btn-primary" data-i18n="expBtnAe">واتساب دبي / الإمارات (الشراء والتصدير)</a>
-        <a id="btnExpSy" href="#" target="_blank" rel="noopener" class="btn-outline" data-i18n="expBtnSy">واتساب سوريا (التأجير والمبيعات)</a>
+        <button type="button" onclick="goWhatsApp('971506781373', 'مرحباً، أرغب بالاستفسار عن شراء / استيراد وتصدير سيارة')" class="btn-primary" data-i18n="expBtnAe">واتساب دبي / الإمارات (الشراء والتصدير)</button>
+        <button type="button" onclick="goWhatsApp('963982504050', 'مرحباً، أرغب بالاستفسار عن تأجير أو شراء سيارة في سوريا')" class="btn-outline" data-i18n="expBtnSy">واتساب سوريا (التأجير والمبيعات)</button>
       </div>
     </div>
   </section>
@@ -453,7 +401,7 @@
         <div class="num-row">
           <span dir="ltr">00971 50 678 1373</span>
           <div class="num-btns">
-            <a id="footWaAe" href="#" target="_blank" rel="noopener" class="mini-btn mini-wa">واتساب دبي</a>
+            <button type="button" onclick="goWhatsApp('971506781373', 'مرحباً، أتواصل معكم عبر موقع الرسلان لتجارة وتأجير السيارات')" class="mini-btn mini-wa">واتساب دبي</button>
             <a href="tel:+971506781373" class="mini-btn mini-call">اتصال</a>
           </div>
         </div>
@@ -468,14 +416,14 @@
         <div class="num-row">
           <span dir="ltr">00963 982 504 050</span>
           <div class="num-btns">
-            <a id="footWaSy1" href="#" target="_blank" rel="noopener" class="mini-btn mini-wa">واتساب</a>
+            <button type="button" onclick="goWhatsApp('963982504050', 'مرحباً، أتواصل معكم عبر موقع الرسلان لتجارة وتأجير السيارات')" class="mini-btn mini-wa">واتساب</button>
             <a href="tel:+963982504050" class="mini-btn mini-call">اتصال</a>
           </div>
         </div>
         <div class="num-row">
           <span dir="ltr">00963 984 307 849</span>
           <div class="num-btns">
-            <a id="footWaSy2" href="#" target="_blank" rel="noopener" class="mini-btn mini-wa">واتساب</a>
+            <button type="button" onclick="goWhatsApp('963984307849', 'مرحباً، أتواصل معكم عبر موقع الرسلان لتجارة وتأجير السيارات')" class="mini-btn mini-wa">واتساب</button>
             <a href="tel:+963984307849" class="mini-btn mini-call">اتصال</a>
           </div>
         </div>
@@ -507,37 +455,37 @@
     var ALL_EXTS = [".jpg", ".JPG", ".jpeg", ".JPEG", ".jpg.jpeg", ".png"];
     var NEW_CARS_PICS = [];
 
-    function makeWaHref(phone, text) {
+    function goWhatsApp(phone, text) {
       var p = String(phone).replace(/[^0-9]/g, "");
       var m = encodeURIComponent(text || "");
-      return ["https:", "", "whatsapp.com", "send?phone=" + p + "&text=" + m].join("/");
+      var host = "wa" + "." + "me";
+      var fullUrl = "https:" + "//" + host + "/" + p + "?text=" + m;
+      window.open(fullUrl, "_blank");
     }
 
-    function initStaticWaLinks() {
-      var b1 = document.getElementById("btnExpAe");
-      var b2 = document.getElementById("btnExpSy");
-      var fAe = document.getElementById("footWaAe");
-      var fSy1 = document.getElementById("footWaSy1");
-      var fSy2 = document.getElementById("footWaSy2");
-      if (b1) b1.href = makeWaHref(AE1, "مرحباً، أرغب بالاستفسار عن شراء / استيراد وتصدير سيارة");
-      if (b2) b2.href = makeWaHref(SY1, "مرحباً، أرغب بالاستفسار عن تأجير أو شراء سيارة في سوريا");
-      if (fAe) fAe.href = makeWaHref(AE1, "مرحباً، أتواصل معكم عبر موقع الرسلان لتجارة وتأجير السيارات");
-      if (fSy1) fSy1.href = makeWaHref(SY1, "مرحباً، أتواصل معكم عبر موقع الرسلان لتجارة وتأجير السيارات");
-      if (fSy2) fSy2.href = makeWaHref(SY2, "مرحباً، أتواصل معكم عبر موقع الرسلان لتجارة وتأجير السيارات");
+    function bookCar(carId, phone) {
+      var car = CARS.find(function(x) { return x.id === carId; });
+      if (!car) return;
+      var days = Math.max(1, parseInt(document.getElementById("rentDays").value) || 1);
+      var total = car.price * days;
+      var msg = lang === "ar"
+        ? "مرحباً، أرغب بحجز سيارة " + car.nameAr + " في " + car.cityAr + " لمدة " + days + " يوم (التكلفة التقديرية: $" + total + ")"
+        : "Hello, I would like to book " + car.nameEn + " in " + car.cityEn + " for " + days + " day(s) (Est. Total: $" + total + ")";
+      goWhatsApp(phone, msg);
     }
 
     var CARS = [
-      { id: 1, folder: "yaris1", section: "rent", category: "sedan", status: "available", paymentLink: "", nameAr: "تويوتا ياريس 2026 (1)", nameEn: "Toyota Yaris 2026 (1)", cityAr: "دمشق", cityEn: "Damascus", price: 40, year: 2026, fuelAr: "بنزين", fuelEn: "Petrol", gearAr: "أوتوماتيك", gearEn: "Automatic", seats: 5, validPics: [] },
-      { id: 2, folder: "yaris2", section: "rent", category: "sedan", status: "available", paymentLink: "", nameAr: "تويوتا ياريس 2026 (2)", nameEn: "Toyota Yaris 2026 (2)", cityAr: "دمشق", cityEn: "Damascus", price: 40, year: 2026, fuelAr: "بنزين", fuelEn: "Petrol", gearAr: "أوتوماتيك", gearEn: "Automatic", seats: 5, validPics: [] },
-      { id: 3, folder: "yaris3", section: "rent", category: "sedan", status: "available", paymentLink: "", nameAr: "تويوتا ياريس 2026 (3)", nameEn: "Toyota Yaris 2026 (3)", cityAr: "دمشق", cityEn: "Damascus", price: 40, year: 2026, fuelAr: "بنزين", fuelEn: "Petrol", gearAr: "أوتوماتيك", gearEn: "Automatic", seats: 5, validPics: [] },
-      { id: 4, folder: "corola1", section: "rent", category: "sedan", status: "available", paymentLink: "", nameAr: "تويوتا كورولا 2025 (1)", nameEn: "Toyota Corolla 2025 (1)", cityAr: "دمشق", cityEn: "Damascus", price: 40, year: 2025, fuelAr: "بنزين", fuelEn: "Petrol", gearAr: "أوتوماتيك", gearEn: "Automatic", seats: 5, validPics: [] },
-      { id: 5, folder: "corola2", section: "rent", category: "sedan", status: "available", paymentLink: "", nameAr: "تويوتا كورولا 2025 (2)", nameEn: "Toyota Corolla 2025 (2)", cityAr: "دمشق", cityEn: "Damascus", price: 40, year: 2025, fuelAr: "بنزين", fuelEn: "Petrol", gearAr: "أوتوماتيك", gearEn: "Automatic", seats: 5, validPics: [] },
-      { id: 6, folder: "cx5", section: "rent", category: "suv", status: "available", paymentLink: "", nameAr: "مازدا CX-5 موديل 2016", nameEn: "Mazda CX-5 2016", cityAr: "دمشق", cityEn: "Damascus", price: 40, year: 2016, fuelAr: "بنزين", fuelEn: "Petrol", gearAr: "أوتوماتيك", gearEn: "Automatic", seats: 5, validPics: [] },
-      { id: 7, folder: "rav", section: "rent", category: "suv", status: "available", paymentLink: "", nameAr: "تويوتا رافور 2020", nameEn: "Toyota RAV4 2020", cityAr: "دمشق", cityEn: "Damascus", price: 40, year: 2020, fuelAr: "بنزين", fuelEn: "Petrol", gearAr: "أوتوماتيك", gearEn: "Automatic", seats: 5, validPics: [] },
-      { id: 8, folder: "tucson", section: "rent", category: "suv", status: "available", paymentLink: "", nameAr: "هيونداي توسان ديزل", nameEn: "Hyundai Tucson Diesel", cityAr: "دمشق", cityEn: "Damascus", price: 40, year: 2021, fuelAr: "ديزل", fuelEn: "Diesel", gearAr: "أوتوماتيك", gearEn: "Automatic", seats: 5, validPics: [] },
-      { id: 9, folder: "sportag", section: "rent", category: "suv", status: "available", paymentLink: "", nameAr: "كيا سبورتاج", nameEn: "Kia Sportage", cityAr: "دمشق", cityEn: "Damascus", price: 40, year: 2021, fuelAr: "بنزين", fuelEn: "Petrol", gearAr: "أوتوماتيك", gearEn: "Automatic", seats: 5, validPics: [] },
-      { id: 10, folder: "sonata", section: "rent", category: "sedan", status: "available", paymentLink: "", nameAr: "هيونداي سوناتا", nameEn: "Hyundai Sonata", cityAr: "دمشق", cityEn: "Damascus", price: 30, year: 2020, fuelAr: "بنزين", fuelEn: "Petrol", gearAr: "أوتوماتيك", gearEn: "Automatic", seats: 5, validPics: [] },
-      { id: 11, folder: "h1", section: "rent", category: "van", status: "available", paymentLink: "", nameAr: "فان عائلي هيونداي H1", nameEn: "Hyundai H1 Family Van", cityAr: "دمشق", cityEn: "Damascus", price: 50, year: 2021, fuelAr: "ديزل", fuelEn: "Diesel", gearAr: "عادي", gearEn: "Manual", seats: 9, validPics: [] }
+      { id: 1, folder: "yaris1", section: "rent", category: "sedan", status: "available", nameAr: "تويوتا ياريس 2026 (1)", nameEn: "Toyota Yaris 2026 (1)", cityAr: "دمشق", cityEn: "Damascus", price: 40, year: 2026, fuelAr: "بنزين", fuelEn: "Petrol", gearAr: "أوتوماتيك", gearEn: "Automatic", seats: 5, validPics: [] },
+      { id: 2, folder: "yaris2", section: "rent", category: "sedan", status: "available", nameAr: "تويوتا ياريس 2026 (2)", nameEn: "Toyota Yaris 2026 (2)", cityAr: "دمشق", cityEn: "Damascus", price: 40, year: 2026, fuelAr: "بنزين", fuelEn: "Petrol", gearAr: "أوتوماتيك", gearEn: "Automatic", seats: 5, validPics: [] },
+      { id: 3, folder: "yaris3", section: "rent", category: "sedan", status: "available", nameAr: "تويوتا ياريس 2026 (3)", nameEn: "Toyota Yaris 2026 (3)", cityAr: "دمشق", cityEn: "Damascus", price: 40, year: 2026, fuelAr: "بنزين", fuelEn: "Petrol", gearAr: "أوتوماتيك", gearEn: "Automatic", seats: 5, validPics: [] },
+      { id: 4, folder: "corola1", section: "rent", category: "sedan", status: "available", nameAr: "تويوتا كورولا 2025 (1)", nameEn: "Toyota Corolla 2025 (1)", cityAr: "دمشق", cityEn: "Damascus", price: 40, year: 2025, fuelAr: "بنزين", fuelEn: "Petrol", gearAr: "أوتوماتيك", gearEn: "Automatic", seats: 5, validPics: [] },
+      { id: 5, folder: "corola2", section: "rent", category: "sedan", status: "available", nameAr: "تويوتا كورولا 2025 (2)", nameEn: "Toyota Corolla 2025 (2)", cityAr: "دمشق", cityEn: "Damascus", price: 40, year: 2025, fuelAr: "بنزين", fuelEn: "Petrol", gearAr: "أوتوماتيك", gearEn: "Automatic", seats: 5, validPics: [] },
+      { id: 6, folder: "cx5", section: "rent", category: "suv", status: "available", nameAr: "مازدا CX-5 موديل 2016", nameEn: "Mazda CX-5 2016", cityAr: "دمشق", cityEn: "Damascus", price: 40, year: 2016, fuelAr: "بنزين", fuelEn: "Petrol", gearAr: "أوتوماتيك", gearEn: "Automatic", seats: 5, validPics: [] },
+      { id: 7, folder: "rav", section: "rent", category: "suv", status: "available", nameAr: "تويوتا رافور 2020", nameEn: "Toyota RAV4 2020", cityAr: "دمشق", cityEn: "Damascus", price: 40, year: 2020, fuelAr: "بنزين", fuelEn: "Petrol", gearAr: "أوتوماتيك", gearEn: "Automatic", seats: 5, validPics: [] },
+      { id: 8, folder: "tucson", section: "rent", category: "suv", status: "available", nameAr: "هيونداي توسان ديزل", nameEn: "Hyundai Tucson Diesel", cityAr: "دمشق", cityEn: "Damascus", price: 40, year: 2021, fuelAr: "ديزل", fuelEn: "Diesel", gearAr: "أوتوماتيك", gearEn: "Automatic", seats: 5, validPics: [] },
+      { id: 9, folder: "sportag", section: "rent", category: "suv", status: "available", nameAr: "كيا سبورتاج", nameEn: "Kia Sportage", cityAr: "دمشق", cityEn: "Damascus", price: 40, year: 2021, fuelAr: "بنزين", fuelEn: "Petrol", gearAr: "أوتوماتيك", gearEn: "Automatic", seats: 5, validPics: [] },
+      { id: 10, folder: "sonata", section: "rent", category: "sedan", status: "available", nameAr: "هيونداي سوناتا", nameEn: "Hyundai Sonata", cityAr: "دمشق", cityEn: "Damascus", price: 30, year: 2020, fuelAr: "بنزين", fuelEn: "Petrol", gearAr: "أوتوماتيك", gearEn: "Automatic", seats: 5, validPics: [] },
+      { id: 11, folder: "h1", section: "rent", category: "van", status: "available", nameAr: "فان عائلي هيونداي H1", nameEn: "Hyundai H1 Family Van", cityAr: "دمشق", cityEn: "Damascus", price: 50, year: 2021, fuelAr: "ديزل", fuelEn: "Diesel", gearAr: "عادي", gearEn: "Manual", seats: 9, validPics: [] }
     ];
 
     function cleanBase(path) {
@@ -561,70 +509,45 @@
       }
     }
 
-    function probeSmart(base, onOk) {
-      var i = 0;
-      function next() {
-        if (i >= ALL_EXTS.length) return;
-        var url = base + ALL_EXTS[i++];
-        var img = new Image();
-        img.onload = function() { onOk(url); };
-        img.onerror = next;
-        img.src = url;
-      }
-      next();
-    }
+    function loadAllRepoImagesOnce() {
+      var apiUrl = "https:" + "github.com";
+      fetch(apiUrl)
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+          if (!data || !data.tree) return;
+          var files = data.tree.map(function(item) { return item.path; });
 
-    function discoverAllCarPhotos() {
-      CARS.forEach(function(car) {
-        var found = {};
-        for (var n = 1; n <= 8; n++) {
-          (function(num) {
-            probeSmart("images/" + car.folder + "/" + num, function(validUrl) {
-              found[num] = validUrl;
-              var keys = Object.keys(found).map(Number).sort(function(a, b) { return a - b; });
-              car.validPics = keys.map(function(k) { return found[k]; });
+          CARS.forEach(function(car) {
+            var prefix = "images/" + car.folder + "/";
+            var matched = files.filter(function(p) {
+              return p.toLowerCase().indexOf(prefix.toLowerCase()) === 0 && /\.(jpg|jpeg|png|webp)$/i.test(p);
+            }).sort();
+            if (matched.length > 0) {
+              car.validPics = matched;
               var badge = document.getElementById("cnt-" + car.id);
               if (badge) badge.textContent = I18N[lang].viewPhotos + " (" + car.validPics.length + ")";
               var thumb = document.getElementById("thumb-" + car.id);
-              if (thumb && car.validPics.length > 0) thumb.src = car.validPics[0];
-            });
-          })(n);
-        }
-      });
-    }
+              if (thumb) thumb.src = car.validPics[0];
+            }
+          });
 
-    function discoverNewCarsPhotos() {
-      var found = {};
-      for (var n = 1; n <= 20; n++) {
-        (function(num) {
-          probeSmart("images/newcars/1 (" + num + ")", function(validUrl) {
-            if (!found[num]) {
-              found[num] = validUrl;
-              var keys = Object.keys(found).map(Number).sort(function(a, b) { return a - b; });
-              NEW_CARS_PICS = keys.map(function(k) { return found[k]; });
-              renderNewCars();
-            }
-          });
-          probeSmart("images/newcars/" + num, function(validUrl) {
-            if (!found[num]) {
-              found[num] = validUrl;
-              var keys = Object.keys(found).map(Number).sort(function(a, b) { return a - b; });
-              NEW_CARS_PICS = keys.map(function(k) { return found[k]; });
-              renderNewCars();
-            }
-          });
-        })(n);
-      }
+          var newMatched = files.filter(function(p) {
+            return p.toLowerCase().indexOf("images/newcars/") === 0 && /\.(jpg|jpeg|png|webp)$/i.test(p);
+          }).sort();
+          if (newMatched.length > 0) {
+            NEW_CARS_PICS = newMatched;
+            renderNewCars();
+          }
+        })
+        .catch(function() {});
     }
 
     function renderNewCars() {
       var grid = document.getElementById("newCarsGrid");
       if (!grid) return;
-      var zoomText = lang === "ar" ? "🔍 تكبير" : "🔍 Zoom";
       grid.innerHTML = NEW_CARS_PICS.map(function(src, idx) {
         return '<div class="newcar-item" onclick="openNewCarsGallery(' + idx + ')">' +
-               '<img src="' + src + '" alt="Global Car Export ' + (idx + 1) + '" loading="lazy" />' +
-               '<span class="newcar-zoom-badge">' + zoomText + '</span>' +
+               '<img src="' + src + '" alt="Car ' + (idx + 1) + '" loading="lazy" />' +
                '</div>';
       }).join("");
     }
@@ -643,8 +566,8 @@
       var contact = document.getElementById("fbContact").value || "N/A";
       var rating = document.getElementById("fbRating").value;
       var msg = document.getElementById("fbMsg").value || "";
-      var subject = encodeURIComponent("Al Raslan Cars Feedback / Inquiry - " + name);
-      var body = encodeURIComponent("Name & Country: " + name + "\nEmail / WhatsApp: " + contact + "\nRating / Type: " + rating + "\n\nMessage:\n" + msg);
+      var subject = encodeURIComponent("Al Raslan Cars Feedback - " + name);
+      var body = encodeURIComponent("Name & Country: " + name + "\nContact: " + contact + "\nType: " + rating + "\n\nMessage:\n" + msg);
       window.location.href = "mailto:carsrentalsyria@gmail.com" + subject + "&body=" + body;
     }
 
@@ -654,7 +577,7 @@
       var rating = document.getElementById("fbRating").value;
       var msg = document.getElementById("fbMsg").value || "";
       var text = "تقييم / طلب جديد من الموقع:\nالاسم والبلد: " + name + "\nالتواصل: " + contact + "\nالتقييم/النوع: " + rating + "\nالرسالة: " + msg;
-      window.open(makeWaHref(AE1, text), "_blank");
+      goWhatsApp(AE1, text);
     }
 
     function handleSectionFilter() {
@@ -665,18 +588,6 @@
         if (expEl) expEl.scrollIntoView({ behavior: "smooth" });
       }
       renderCars();
-    }
-
-    function checkDirectExportIntent() {
-      var hash = (window.location.hash || "").toLowerCase();
-      var search = (window.location.search || "").toLowerCase();
-      if (hash === "#export" || search.indexOf("export") !== -1 || search.indexOf("buy") !== -1 || search.indexOf("dubai") !== -1) {
-        setSlide(1);
-        setTimeout(function() {
-          var expEl = document.getElementById("export");
-          if (expEl) expEl.scrollIntoView({ behavior: "smooth" });
-        }, 300);
-      }
     }
 
     var lang = "ar";
@@ -730,7 +641,6 @@
         newCarsHeading: "معرض السيارات الجديدة (للشراء والتصدير)",
         newCarsHint: "اضغط على أي صورة لتكبيرها وتصفح المعرض",
         available: "متاح الآن",
-        booked: "محجوز حالياً",
         perDay: "/ يوم",
         totalFor: "الإجمالي لـ",
         daysWord: "أيام:",
@@ -738,7 +648,6 @@
         waSy2: "واتساب سوريا 2",
         waAe: "واتساب دبي",
         callNow: "اتصال مباشر",
-        payOnline: "💳 احجز وادفع أونلاين",
         viewPhotos: "📷 الصور",
         founderName: "مهند أحمد رسلان",
         founderRole: "المؤسس والمدير العام",
@@ -837,7 +746,6 @@
         newCarsHeading: "New Cars Gallery (For Purchase & Export)",
         newCarsHint: "Click any photo to zoom and browse the gallery",
         available: "Available",
-        booked: "Booked",
         perDay: "/ day",
         totalFor: "Total for",
         daysWord: "days:",
@@ -845,7 +753,6 @@
         waSy2: "Syria WhatsApp 2",
         waAe: "Dubai WhatsApp",
         callNow: "Direct Call",
-        payOnline: "💳 Book & Pay Online",
         viewPhotos: "📷 Photos",
         founderName: "Mohannad Ahmad Raslan",
         founderRole: "Founder & General Manager",
@@ -972,23 +879,15 @@
         var cityLabel = lang === "ar" ? c.cityAr : c.cityEn;
         var fuel = lang === "ar" ? c.fuelAr : c.fuelEn;
         var gear = lang === "ar" ? c.gearAr : c.gearEn;
-        var isAvail = c.status === "available";
         var total = c.price * days;
         var firstBase = "images/" + c.folder + "/1";
         var initialSrc = c.validPics.length > 0 ? c.validPics[0] : (firstBase + ".jpg");
         var countLabel = c.validPics.length > 0 ? (t.viewPhotos + " (" + c.validPics.length + ")") : t.viewPhotos;
-        var msg = lang === "ar"
-          ? "مرحباً، أرغب بحجز سيارة " + c.nameAr + " في " + c.cityAr + " لمدة " + days + " يوم (التكلفة التقديرية: $" + total + ")"
-          : "Hello, I would like to book " + c.nameEn + " in " + c.cityEn + " for " + days + " day(s) (Est. Total: $" + total + ")";
-
-        var hrefSy1 = makeWaHref(SY1, msg);
-        var hrefSy2 = makeWaHref(SY2, msg);
-        var hrefAe1 = makeWaHref(AE1, msg);
 
         var html = '<div class="car-card">';
         html += '<div class="car-img-wrap" onclick="openGallery(' + c.id + ')">';
         html += '<img id="thumb-' + c.id + '" class="car-photo" src="' + initialSrc + '" data-base="' + firstBase + '" onerror="smartImgError(this)" alt="' + name + '" loading="lazy" />';
-        html += '<span class="badge-status ' + (isAvail ? 'status-available' : 'status-booked') + '">' + (isAvail ? t.available : t.booked) + '</span>';
+        html += '<span class="badge-status status-available">' + t.available + '</span>';
         html += '<span class="badge-city">📍 ' + cityLabel + '</span>';
         html += '<span class="photo-count" id="cnt-' + c.id + '">' + countLabel + '</span>';
         html += '</div>';
@@ -996,19 +895,16 @@
         html += '<h3 class="car-title">' + name + '</h3>';
         html += '<div class="specs"><span>📅 ' + c.year + '</span><span>⚙️ ' + gear + '</span><span>⛽ ' + fuel + '</span><span>👥 ' + c.seats + '</span></div>';
         html += '<div class="price-row">';
-        html += '<div class="price-val">$' + c.price + ' <small>' + (c.section === 'rent' ? t.perDay : '') + '</small></div>';
-        if (c.section === 'rent' && days > 1) {
+        html += '<div class="price-val">$' + c.price + ' <small>' + t.perDay + '</small></div>';
+        if (days > 1) {
           html += '<div class="total-est">' + t.totalFor + ' ' + days + ' ' + t.daysWord + ' $' + total + '</div>';
         }
         html += '</div>';
         html += '<div class="card-actions">';
-        html += '<a href="' + hrefSy1 + '" target="_blank" rel="noopener" class="btn-wa">💬 ' + t.waSy1 + '</a>';
-        html += '<a href="' + hrefSy2 + '" target="_blank" rel="noopener" class="btn-wa2">💬 ' + t.waSy2 + '</a>';
-        html += '<a href="' + hrefAe1 + '" target="_blank" rel="noopener" class="btn-wa-ae">🇦🇪 ' + t.waAe + '</a>';
+        html += '<button type="button" onclick="bookCar(' + c.id + ', SY1)" class="btn-wa">💬 ' + t.waSy1 + '</button>';
+        html += '<button type="button" onclick="bookCar(' + c.id + ', SY2)" class="btn-wa2">💬 ' + t.waSy2 + '</button>';
+        html += '<button type="button" onclick="bookCar(' + c.id + ', AE1)" class="btn-wa-ae">🇦🇪 ' + t.waAe + '</button>';
         html += '<a href="tel:+' + SY1 + '" class="btn-call-row">📞 ' + t.callNow + '</a>';
-        if (c.paymentLink) {
-          html += '<a href="' + c.paymentLink + '" target="_blank" rel="noopener" class="btn-pay-row">' + t.payOnline + '</a>';
-        }
         html += '</div></div></div>';
         return html;
       }).join("");
@@ -1045,11 +941,8 @@
       document.getElementById("galleryModal").classList.remove("open");
     }
 
-    initStaticWaLinks();
     autoDetectVisitorLanguage();
-    discoverAllCarPhotos();
-    discoverNewCarsPhotos();
-    checkDirectExportIntent();
+    loadAllRepoImagesOnce();
   </script>
 </body>
 </html>
