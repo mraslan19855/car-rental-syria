@@ -504,10 +504,9 @@
     var SY1 = "963982504050";
     var SY2 = "963984307849";
     var AE1 = "971506781373";
-    var ALL_EXTS = [".jpg", ".jpeg", ".png", ".webp"];
+    var ALL_EXTS = [".jpg", ".jpeg", ".jpg.jpeg", ".png", ".webp"];
     var NEW_CARS_PICS = [];
 
-    /* دالة موحدة تفتح واتساب مباشرة بالصيغة الرسمية دون أي خطأ */
     function openWhatsApp(phone, messageText) {
       var cleanPhone = String(phone).replace(/[^0-9]/g, "");
       var encodedMsg = encodeURIComponent(messageText || "");
@@ -544,66 +543,65 @@
       }
     }
 
-    function probeSequential(getPathFn, index, onFound, onStop) {
-      var extsToTry = [".jpg", ".jpeg", ".jpg.jpeg"];
-      var eIdx = 0;
-      function tryExt() {
-        if (eIdx >= extsToTry.length) {
-          if (onStop) onStop();
-          return;
-        }
-        var url = getPathFn(index) + extsToTry[eIdx];
-        var tester = new Image();
-        tester.onload = function() {
-          onFound(url);
-          probeSequential(getPathFn, index + 1, onFound, onStop);
-        };
-        tester.onerror = function() {
-          eIdx++;
-          tryExt();
-        };
-        tester.src = url;
+    function probeSmart(base, onOk) {
+      var exts = [".jpg", ".jpeg", ".jpg.jpeg", ".png", ".webp"];
+      var i = 0;
+      function next() {
+        if (i >= exts.length) return;
+        var url = base + exts[i++];
+        var img = new Image();
+        img.onload = function() { onOk(url); };
+        img.onerror = next;
+        img.src = url;
       }
-      tryExt();
+      next();
     }
 
     function discoverAllCarPhotos() {
-      CARS.forEach(function(car) {
-        probeSequential(
-          function(n) { return "images/" + car.folder + "/" + n; },
-          1,
-          function(validUrl) {
-            car.validPics.push(validUrl);
-            var badge = document.getElementById("cnt-" + car.id);
-            if (badge) badge.textContent = I18N[lang].viewPhotos + " (" + car.validPics.length + ")";
-            var thumb = document.getElementById("thumb-" + car.id);
-            if (thumb && car.validPics.length === 1) thumb.src = validUrl;
+      CARS.forEach(function(car, cIdx) {
+        setTimeout(function() {
+          var found = {};
+          for (var n = 1; n <= 10; n++) {
+            (function(num) {
+              probeSmart("images/" + car.folder + "/" + num, function(validUrl) {
+                found[num] = validUrl;
+                var keys = Object.keys(found).map(Number).sort(function(a, b) { return a - b; });
+                car.validPics = keys.map(function(k) { return found[k]; });
+                var badge = document.getElementById("cnt-" + car.id);
+                if (badge) badge.textContent = I18N[lang].viewPhotos + " (" + car.validPics.length + ")";
+                var thumb = document.getElementById("thumb-" + car.id);
+                if (thumb && car.validPics.length > 0) thumb.src = car.validPics[0];
+              });
+            })(n);
           }
-        );
+        }, cIdx * 100);
       });
     }
 
     function discoverNewCarsPhotos() {
-      probeSequential(
-        function(n) { return "images/newcars/1 (" + n + ")"; },
-        1,
-        function(validUrl) {
-          NEW_CARS_PICS.push(validUrl);
-          renderNewCars();
-        },
-        function() {
-          if (NEW_CARS_PICS.length === 0) {
-            probeSequential(
-              function(n) { return "images/newcars/" + n; },
-              1,
-              function(validUrl) {
-                NEW_CARS_PICS.push(validUrl);
+      var found = {};
+      for (var n = 1; n <= 25; n++) {
+        (function(num) {
+          setTimeout(function() {
+            probeSmart("images/newcars/1 (" + num + ")", function(validUrl) {
+              if (!found[num]) {
+                found[num] = validUrl;
+                var keys = Object.keys(found).map(Number).sort(function(a, b) { return a - b; });
+                NEW_CARS_PICS = keys.map(function(k) { return found[k]; });
                 renderNewCars();
               }
-            );
-          }
-        }
-      );
+            });
+            probeSmart("images/newcars/" + num, function(validUrl) {
+              if (!found[num]) {
+                found[num] = validUrl;
+                var keys = Object.keys(found).map(Number).sort(function(a, b) { return a - b; });
+                NEW_CARS_PICS = keys.map(function(k) { return found[k]; });
+                renderNewCars();
+              }
+            });
+          }, num * 40);
+        })(n);
+      }
     }
 
     function renderNewCars() {
