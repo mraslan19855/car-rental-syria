@@ -7,13 +7,6 @@
   <meta name="description" content="الرسلان لتجارة وتأجير السيارات بإدارة مهند أحمد رسلان: استئجار سيارات في سوريا (دمشق، مطار دمشق الدولي، حلب، إدلب) وشراء واستيراد وتصدير جميع أنواع السيارات من دبي والصين وأمريكا وأوروبا وآسيا إلى أفريقيا وسوريا وجميع أنحاء العالم." />
   <meta name="keywords" content="الرسلان لتجارة وتأجير السيارات, استئجار سيارات في سوريا, تأجير سيارات دمشق, تأجير سيارات حلب, ايجار سيارات مطار دمشق, شراء سيارة, استيراد وتصدير جميع انواع السيارات, تصدير سيارات من دبي, استيراد سيارات من الصين وامريكا واوروبا, تويوتا, لكزس, هيونداي, كيا, بي واي دي, ام جي, شانجان, جيلي, شيري, جيتور, مرسيدس, بي ام دبليو, اودي, نيسان, فورد, شيفروليه, Car Rental Syria, Global Car Import Export, Dubai Car Export, Buy Car" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
-  <link rel="canonical" href="https://carrentalsyria.com" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="الرسلان لتجارة وتأجير السيارات | Al Raslan Cars Trading & Rental" />
-  <meta property="og:title" content="الرسلان لتجارة وتأجير السيارات | استئجار سيارات في سوريا واستيراد وتصدير عالمي" />
-  <meta property="og:description" content="استئجار سيارات في سوريا وشراء واستيراد وتصدير جميع أنواع السيارات من دبي إلى أفريقيا وآسيا وأمريكا وأوروبا والصين والعالم." />
-  <meta property="og:url" content="https://carrentalsyria.com" />
-  <meta property="og:image" content="https://carrentalsyria.com" />
   <link rel="icon" href="images/logo.jpg" type="image/jpeg" />
   <link rel="preconnect" href="https://googleapis.com" />
   <link rel="preconnect" href="https://gstatic.com" crossorigin />
@@ -149,7 +142,8 @@
 
     @media (max-width:960px) { .nav-links{display:none} .pill-header{padding:6px 14px} .brand-logo-img{height:42px} .brand-ar{font-size:0.88rem} .brand-en{font-size:0.58rem} .about-card,.reviews-layout{grid-template-columns:1fr} .about-card{text-align:center} }
   </style>
-</head><body>
+</head>
+<body>
 
   <div class="floating-header-wrap">
     <header class="pill-header">
@@ -284,8 +278,8 @@
         نوفّر ونصدّر جميع أنواع السيارات العالمية: تويوتا (Toyota)، لكزس (Lexus)، هيونداي (Hyundai)، كيا (Kia)، بي واي دي (BYD)، إم جي (MG)، شانجان (Changan)، جيلي (Geely)، شيري (Chery)، جيتور (Jetour)، هافال (Haval)، مرسيدس بنز (Mercedes-Benz)، بي إم دبليو (BMW)، أودي (Audi)، بورش (Porsche)، لاند روفر (Land Rover)، نيسان (Nissan)، مازدا (Mazda)، ميتسوبيشي (Mitsubishi)، هوندا (Honda)، فورد (Ford)، شيفروليه (Chevrolet)، جي إم سي (GMC)، جيب (Jeep) وغيرها.
       </p>
       <div class="hero-btns" style="justify-content: flex-start;">
-        <button type="button" onclick="goWhatsApp('971506781373', 'مرحباً، أرغب بالاستفسار عن شراء / استيراد وتصدير سيارة')" class="btn-primary" data-i18n="expBtnAe">واتساب دبي / الإمارات (الشراء والتصدير)</button>
-        <button type="button" onclick="goWhatsApp('963982504050', 'مرحباً، أرغب بالاستفسار عن تأجير أو شراء سيارة في سوريا')" class="btn-outline" data-i18n="expBtnSy">واتساب سوريا (التأجير والمبيعات)</button>
+        <a id="btnExpAe" href="#" target="_blank" rel="noopener" class="btn-primary" data-i18n="expBtnAe">واتساب دبي / الإمارات (الشراء والتصدير)</a>
+        <a id="btnExpSy" href="#" target="_blank" rel="noopener" class="btn-outline" data-i18n="expBtnSy">واتساب سوريا (التأجير والمبيعات)</a>
       </div>
     </div>
   </section>
@@ -380,7 +374,7 @@
           </div>
           <div class="form-btns">
             <button type="button" class="btn-primary" style="justify-content:center;" onclick="sendFeedbackEmail()" data-i18n="fbBtnEmail">📧 إرسال للإيميل</button>
-            <button type="button" class="btn-outline" style="justify-content:center;" onclick="sendFeedbackWa()" data-i18n="fbBtnWa">💬 إرسال واتساب</button>
+            <a id="btnFbWa" href="#" target="_blank" rel="noopener" class="btn-outline" style="justify-content:center;" onclick="prepareFeedbackWa()" data-i18n="fbBtnWa">💬 إرسال واتساب</a>
           </div>
         </div>
       </div>
@@ -400,12 +394,12 @@
         <div class="num-row">
           <span dir="ltr">00971 50 678 1373</span>
           <div class="num-btns">
-            <button type="button" onclick="goWhatsApp('971506781373', 'مرحباً، أتواصل معكم عبر موقع الرسلان لتجارة وتأجير السيارات')" class="mini-btn mini-wa">واتساب دبي</button>
+            <a id="footWaAe" href="#" target="_blank" rel="noopener" class="mini-btn mini-wa">واتساب دبي</a>
             <a href="tel:+971506781373" class="mini-btn mini-call">اتصال</a>
           </div>
         </div>
         <div class="social-row">
-          <a href="https://facebook.com" target="_blank" rel="noopener" class="social-pill">📘 Facebook</a>
+          <a id="fbPageLink" href="#" target="_blank" rel="noopener" class="social-pill">📘 Facebook</a>
           <span class="social-pill social-soon">📸 Instagram (قريباً)</span>
           <span class="social-pill social-soon">🎵 TikTok (قريباً)</span>
         </div>
@@ -415,14 +409,14 @@
         <div class="num-row">
           <span dir="ltr">00963 982 504 050</span>
           <div class="num-btns">
-            <button type="button" onclick="goWhatsApp('963982504050', 'مرحباً، أتواصل معكم عبر موقع الرسلان لتجارة وتأجير السيارات')" class="mini-btn mini-wa">واتساب</button>
+            <a id="footWaSy1" href="#" target="_blank" rel="noopener" class="mini-btn mini-wa">واتساب</a>
             <a href="tel:+963982504050" class="mini-btn mini-call">اتصال</a>
           </div>
         </div>
         <div class="num-row">
           <span dir="ltr">00963 984 307 849</span>
           <div class="num-btns">
-            <button type="button" onclick="goWhatsApp('963984307849', 'مرحباً، أتواصل معكم عبر موقع الرسلان لتجارة وتأجير السيارات')" class="mini-btn mini-wa">واتساب</button>
+            <a id="footWaSy2" href="#" target="_blank" rel="noopener" class="mini-btn mini-wa">واتساب</a>
             <a href="tel:+963984307849" class="mini-btn mini-call">اتصال</a>
           </div>
         </div>
@@ -454,22 +448,40 @@
     var ALL_EXTS = [".jpg", ".JPG", ".jpeg", ".JPEG", ".jpg.jpeg", ".png"];
     var NEW_CARS_PICS = [];
 
-    function goWhatsApp(phone, text) {
+    function buildWaUrl(phone, text) {
       var s = String.fromCharCode(47);
       var p = String(phone).replace(/[^0-9]/g, "");
       var m = encodeURIComponent(text || "");
-      window.location.href = "https:" + s + s + "whatsapp.com" + s + "send?phone=" + p + "&text=" + m;
+      return "https:" + s + s + "whatsapp.com" + s + "send?phone=" + p + "&text=" + m;
     }
 
-    function bookCar(carId, phone) {
-      var car = CARS.find(function(x) { return x.id === carId; });
-      if (!car) return;
-      var days = Math.max(1, parseInt(document.getElementById("rentDays").value) || 1);
-      var total = car.price * days;
-      var msg = lang === "ar"
-        ? "مرحباً، أرغب بحجز سيارة " + car.nameAr + " في " + car.cityAr + " لمدة " + days + " يوم (التكلفة التقديرية: $" + total + ")"
-        : "Hello, I would like to book " + car.nameEn + " in " + car.cityEn + " for " + days + " day(s) (Est. Total: $" + total + ")";
-      goWhatsApp(phone, msg);
+    function initAllLinks() {
+      var s = String.fromCharCode(47);
+      var bAe = document.getElementById("btnExpAe");
+      var bSy = document.getElementById("btnExpSy");
+      var fAe = document.getElementById("footWaAe");
+      var fSy1 = document.getElementById("footWaSy1");
+      var fSy2 = document.getElementById("footWaSy2");
+      var bFbWa = document.getElementById("btnFbWa");
+      var fbPage = document.getElementById("fbPageLink");
+
+      if (bAe) bAe.href = buildWaUrl(AE1, "مرحباً، أرغب بالاستفسار عن شراء / استيراد وتصدير سيارة");
+      if (bSy) bSy.href = buildWaUrl(SY1, "مرحباً، أرغب بالاستفسار عن تأجير أو شراء سيارة في سوريا");
+      if (fAe) fAe.href = buildWaUrl(AE1, "مرحباً، أتواصل معكم عبر موقع الرسلان لتجارة وتأجير السيارات");
+      if (fSy1) fSy1.href = buildWaUrl(SY1, "مرحباً، أتواصل معكم عبر موقع الرسلان لتجارة وتأجير السيارات");
+      if (fSy2) fSy2.href = buildWaUrl(SY2, "مرحباً، أتواصل معكم عبر موقع الرسلان لتجارة وتأجير السيارات");
+      if (bFbWa) bFbWa.href = buildWaUrl(AE1, "مرحباً، أرغب بإرسال تقييم / طلب عبر الموقع");
+      if (fbPage) fbPage.href = "https:" + s + s + "facebook.com" + s + "carrentalsyria";
+    }
+
+    function prepareFeedbackWa() {
+      var name = document.getElementById("fbName").value || "Visitor";
+      var contact = document.getElementById("fbContact").value || "N/A";
+      var rating = document.getElementById("fbRating").value;
+      var msg = document.getElementById("fbMsg").value || "";
+      var text = "تقييم / طلب جديد من الموقع:\nالاسم والبلد: " + name + "\nالتواصل: " + contact + "\nالتقييم/النوع: " + rating + "\nالرسالة: " + msg;
+      var btn = document.getElementById("btnFbWa");
+      if (btn) btn.href = buildWaUrl(AE1, text);
     }
 
     var CARS = [
@@ -568,15 +580,6 @@
       var subject = encodeURIComponent("Al Raslan Cars Feedback - " + name);
       var body = encodeURIComponent("Name & Country: " + name + "\nContact: " + contact + "\nType: " + rating + "\n\nMessage:\n" + msg);
       window.location.href = "mailto:carsrentalsyria@gmail.com" + subject + "&body=" + body;
-    }
-
-    function sendFeedbackWa() {
-      var name = document.getElementById("fbName").value || "Visitor";
-      var contact = document.getElementById("fbContact").value || "N/A";
-      var rating = document.getElementById("fbRating").value;
-      var msg = document.getElementById("fbMsg").value || "";
-      var text = "تقييم / طلب جديد من الموقع:\nالاسم والبلد: " + name + "\nالتواصل: " + contact + "\nالتقييم/النوع: " + rating + "\nالرسالة: " + msg;
-      goWhatsApp(AE1, text);
     }
 
     function handleSectionFilter() {
@@ -882,6 +885,13 @@
         var firstBase = "images/" + c.folder + "/1";
         var initialSrc = c.validPics.length > 0 ? c.validPics[0] : (firstBase + ".jpg");
         var countLabel = c.validPics.length > 0 ? (t.viewPhotos + " (" + c.validPics.length + ")") : t.viewPhotos;
+        var msg = lang === "ar"
+          ? "مرحباً، أرغب بحجز سيارة " + c.nameAr + " في " + c.cityAr + " لمدة " + days + " يوم (التكلفة التقديرية: $" + total + ")"
+          : "Hello, I would like to book " + c.nameEn + " in " + c.cityEn + " for " + days + " day(s) (Est. Total: $" + total + ")";
+
+        var urlSy1 = buildWaUrl(SY1, msg);
+        var urlSy2 = buildWaUrl(SY2, msg);
+        var urlAe1 = buildWaUrl(AE1, msg);
 
         var html = '<div class="car-card">';
         html += '<div class="car-img-wrap" onclick="openGallery(' + c.id + ')">';
@@ -900,9 +910,9 @@
         }
         html += '</div>';
         html += '<div class="card-actions">';
-        html += '<button type="button" onclick="bookCar(' + c.id + ', SY1)" class="btn-wa">💬 ' + t.waSy1 + '</button>';
-        html += '<button type="button" onclick="bookCar(' + c.id + ', SY2)" class="btn-wa2">💬 ' + t.waSy2 + '</button>';
-        html += '<button type="button" onclick="bookCar(' + c.id + ', AE1)" class="btn-wa-ae">🇦🇪 ' + t.waAe + '</button>';
+        html += '<a href="' + urlSy1 + '" target="_blank" rel="noopener" class="btn-wa">💬 ' + t.waSy1 + '</a>';
+        html += '<a href="' + urlSy2 + '" target="_blank" rel="noopener" class="btn-wa2">💬 ' + t.waSy2 + '</a>';
+        html += '<a href="' + urlAe1 + '" target="_blank" rel="noopener" class="btn-wa-ae">🇦🇪 ' + t.waAe + '</a>';
         html += '<a href="tel:+' + SY1 + '" class="btn-call-row">📞 ' + t.callNow + '</a>';
         html += '</div></div></div>';
         return html;
@@ -940,6 +950,7 @@
       document.getElementById("galleryModal").classList.remove("open");
     }
 
+    initAllLinks();
     autoDetectVisitorLanguage();
     loadAllRepoImagesOnce();
   </script>
