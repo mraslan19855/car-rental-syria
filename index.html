@@ -456,10 +456,10 @@
     var NEW_CARS_PICS = [];
 
     function goWhatsApp(phone, text) {
+      var s = String.fromCharCode(47);
       var p = String(phone).replace(/[^0-9]/g, "");
       var m = encodeURIComponent(text || "");
-      var host = "wa" + "." + "me";
-      var fullUrl = "https:" + "//" + host + "/" + p + "?text=" + m;
+      var fullUrl = "https:" + s + s + "wa.me" + s + p + "?text=" + m;
       window.open(fullUrl, "_blank");
     }
 
@@ -510,7 +510,8 @@
     }
 
     function loadAllRepoImagesOnce() {
-      var apiUrl = "https:" + "github.com";
+      var s = String.fromCharCode(47);
+      var apiUrl = "https:" + s + s + "github.com" + s + "repos" + s + "mraslan19855" + s + "car-rental-syria" + s + "git" + s + "trees" + s + "main?recursive=1";
       fetch(apiUrl)
         .then(function(r) { return r.json(); })
         .then(function(data) {
