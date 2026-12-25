@@ -149,8 +149,7 @@
 
     @media (max-width:960px) { .nav-links{display:none} .pill-header{padding:6px 14px} .brand-logo-img{height:42px} .brand-ar{font-size:0.88rem} .brand-en{font-size:0.58rem} .about-card,.reviews-layout{grid-template-columns:1fr} .about-card{text-align:center} }
   </style>
-</head>
-<body>
+</head><body>
 
   <div class="floating-header-wrap">
     <header class="pill-header">
@@ -459,8 +458,7 @@
       var s = String.fromCharCode(47);
       var p = String(phone).replace(/[^0-9]/g, "");
       var m = encodeURIComponent(text || "");
-      var fullUrl = "https:" + s + s + "wa.me" + s + p + "?text=" + m;
-      window.open(fullUrl, "_blank");
+      window.location.href = "https:" + s + s + "whatsapp.com" + s + "send?phone=" + p + "&text=" + m;
     }
 
     function bookCar(carId, phone) {
