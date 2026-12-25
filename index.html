@@ -510,7 +510,7 @@
     function makeWaHref(phone, text) {
       var p = String(phone).replace(/[^0-9]/g, "");
       var m = encodeURIComponent(text || "");
-      return "https:" + "whatsapp.com" + p + "&text=" + m;
+      return ["https:", "", "whatsapp.com", "send?phone=" + p + "&text=" + m].join("/");
     }
 
     function initStaticWaLinks() {
